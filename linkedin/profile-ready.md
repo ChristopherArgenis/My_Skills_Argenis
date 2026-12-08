@@ -41,9 +41,30 @@ Top skills (About section, 5 max): Data Analysis, Python, Machine Learning, Data
 - Freelance Data & Python Developer | Self-employed | {{dates}}
 - Education: B.S. Data Science | {{university}} | 2023-2027 (adjust years)
 
-## 4. Projects section
-- Bank Issues Classifier: `Text classification model that predicts the category of bank customers' problems and routes each ticket to the right team. Also generated banking news summaries for staff. Python, scikit-learn.`
-- Automated Video Pipeline: `Turns a script into a finished narrated video with Python, ffmpeg, text-to-speech (Piper) and Whisper for timing.`
+## 4. Projects (v2)
+
+### Bank Issues Classifier: routing customer problems with NLP
+```
+Banks receive a constant stream of customer problems, and someone has to read each one just to decide who should handle it. I built a model that does that first read.
+
+It takes the text of a customer's problem and predicts its category, so the ticket goes straight to the right team. Think of it as a funnel: raw complaints in, sorted tickets out.
+
+Most of the work was the data: cleaning messy text, tightening categories that overlapped, and testing a simple baseline before anything complex. I also used the pipeline to generate short banking news summaries for staff, so they could see what customers were reporting.
+
+Python, pandas, scikit-learn, NLP.
+```
+Add when available: accuracy/F1, number of categories, number of tickets (raises the humanizer SPECIFICITY score).
+
+### Automated Video Pipeline: from script to narrated video
+```
+A script goes in. A finished, narrated video comes out.
+
+I built a pipeline that generates institutional videos end to end with Python. Text-to-speech (Piper) records the narration, Whisper checks that it's understandable and returns word-level timestamps, and each graphic appears exactly when the voice mentions it. ffmpeg and HyperFrames render the final cut.
+
+What used to be hours of manual editing is now a script I can rerun whenever the text changes.
+
+Python, ffmpeg, Piper TTS, Whisper, HyperFrames, GSAP.
+```
 
 ## 5. Featured
 GitHub (ML repo), YouTube channel. Add the bank post after Dec 15.
