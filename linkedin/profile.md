@@ -26,10 +26,10 @@ Fix in this order. Each step is one paste.
 ## 1. Headline (220 chars max) | pick one
 
 ```
-Data Science student (graduating {{2027}}) | Python & Machine Learning: text classification, report automation | Open to Data Analyst roles, Mexico or remote
+Data Science student (graduating Aug 2027) | Python & Machine Learning: text classification, report automation | Open to Data Analyst roles, Mexico or remote
 ```
 ```
-Junior Data Analyst in the making | Built an ML model that routes bank customer issues by category | Python, ML, automation | Graduating {{2027}}, open to remote
+Junior Data Analyst in the making | Built an ML model that routes bank customer issues by category | Python, ML, automation | Graduating Aug 2027, open to remote
 ```
 ```
 I turn raw data into models that make decisions | Data Science @ {{university}} | Data Analyst / Python | Open to work: Mexico & remote
@@ -42,12 +42,12 @@ Recommended: the second. It carries proof, not just a title.
 ```
 I take data from messy and raw to a model that makes a decision, then automate the reporting so nobody has to do it by hand.
 
-I'm finishing my B.S. in Data Science at {{university}} ({{graduation month year}}) and looking for my first Data Analyst role, in Mexico or remote.
+I'm finishing my B.S. in Data Science at {{university}} (August 2027) and looking for my first Data Analyst role, in Mexico or remote.
 
 What I've built:
 - A text classification model that predicts the category of bank customers' problems and routes each ticket to the right team. {{accuracy}} on {{n}} categories.
 - Report automation apps at UNAM that cut {{report task}} from {{before}} to {{after}}.
-- An information retrieval project for Mexican Sign Language (LSM) at {{institution}}.
+- An information retrieval project for Mexican Sign Language (LSM) at CICESE.
 - A YouTube channel where I explain data and programming topics: {{channel name}}.
 
 Stack: Python (pandas, NumPy, scikit-learn, {{...}}), {{SQL}}, {{BI tool}}.
@@ -75,7 +75,7 @@ Report Automation (Social service / project) | UNAM    {{dates}}
 Built applications that automate {{which}} reports.
 - Reduced {{task}} from {{X}} to {{Y}}
 
-Research Assistant | Mexican Sign Language retrieval | {{CICESE?}}   {{dates}}
+Research Assistant | Mexican Sign Language retrieval | CICESE   {{dates}}
 - {{what you built / dataset size / result}}
 
 Freelance Data & Python Developer                      {{dates}}

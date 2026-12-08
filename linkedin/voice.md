@@ -10,7 +10,7 @@ Items marked (TO CONFIRM) are inferred; fix them if wrong.
 
 - **Name:** {{your name as on LinkedIn}}
 - **What I do, in one sentence:** Data Science student in my final semester who takes data from raw to a working model, and automates the boring reporting in between.
-- **University / graduation:** {{university}}, B.S. in Data Science, graduating {{month year, TO CONFIRM: "agosto 2027"?}}
+- **University / graduation:** {{university}}, B.S. in Data Science, graduating August 2027
 - **Who I am writing for:** recruiters and hiring managers filling **junior Data Analyst / Data Scientist / Python developer** roles, in Mexico or remote (any country). Second audience: data professionals who might refer me.
 - **What I am looking for:** a first full-time role as Data Analyst (open to Data Scientist or Python Developer).
 
@@ -27,7 +27,7 @@ Items marked (TO CONFIRM) are inferred; fix them if wrong.
 
 1. **Bank problem classifier.** Model that predicts the category of customers' banking problems, so tickets are routed through a funnel to the right team. Also generated banking news summaries for staff. (Org name: {{can it be named?}})
 2. **Report automation at UNAM.** Applications that automate report generation. ({{what reports, how long before vs after}})
-3. **Mexican Sign Language (LSM) information retrieval at {{CICESE? TO CONFIRM}}.** Research project on retrieving information from Mexican Sign Language.
+3. **Mexican Sign Language (LSM) information retrieval at CICESE (Ensenada).** Research project on retrieving information from Mexican Sign Language.
 4. **YouTube channel** for knowledge sharing (data / programming). {{channel name, subscribers, videos}}
 5. **Video automation pipeline** (this repo): institutional videos generated with Python, ffmpeg, HyperFrames, Piper TTS and Whisper.
 6. **ML repository** of university and personal machine learning projects. {{GitHub link}}
