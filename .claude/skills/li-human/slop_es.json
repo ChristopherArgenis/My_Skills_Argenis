@@ -1,0 +1,782 @@
+{
+  "version": "1.0-es",
+  "lang": "es",
+  "note": "Léxico en español (México) para humanize.py y detect.py: usar con --lexicon slop_es.json. Adaptación propia del slop.json original (MIT, Jake Schincariol). Las reemplazos vacíos borran la muletilla; revisa que la frase quede gramatical. Edítalo libremente.",
+  "invisible": [
+    {
+      "cp": "U+200B",
+      "name": "ZERO WIDTH SPACE",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200C",
+      "name": "ZERO WIDTH NON-JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200D",
+      "name": "ZERO WIDTH JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+2060",
+      "name": "WORD JOINER",
+      "action": "delete"
+    },
+    {
+      "cp": "U+FEFF",
+      "name": "ZERO WIDTH NO-BREAK SPACE / BOM",
+      "action": "delete"
+    },
+    {
+      "cp": "U+00AD",
+      "name": "SOFT HYPHEN",
+      "action": "delete"
+    },
+    {
+      "cp": "U+180E",
+      "name": "MONGOLIAN VOWEL SEPARATOR",
+      "action": "delete"
+    },
+    {
+      "cp": "U+061C",
+      "name": "ARABIC LETTER MARK",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200E",
+      "name": "LEFT-TO-RIGHT MARK",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200F",
+      "name": "RIGHT-TO-LEFT MARK",
+      "action": "delete"
+    },
+    {
+      "cp": "U+E0000-U+E007F",
+      "name": "TAG CHARACTERS (invisible ASCII smuggling)",
+      "action": "delete"
+    },
+    {
+      "cp": "U+00A0",
+      "name": "NO-BREAK SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+202F",
+      "name": "NARROW NO-BREAK SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2009",
+      "name": "THIN SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2007",
+      "name": "FIGURE SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2003",
+      "name": "EM SPACE",
+      "action": "space"
+    },
+    {
+      "cp": "U+2002",
+      "name": "EN SPACE",
+      "action": "space"
+    }
+  ],
+  "typographic": [
+    {
+      "from": "—",
+      "name": "EM DASH",
+      "to": ", "
+    },
+    {
+      "from": "–",
+      "name": "EN DASH",
+      "to": "-"
+    },
+    {
+      "from": "‘",
+      "name": "LEFT SINGLE QUOTE",
+      "to": "'"
+    },
+    {
+      "from": "’",
+      "name": "RIGHT SINGLE QUOTE",
+      "to": "'"
+    },
+    {
+      "from": "“",
+      "name": "LEFT DOUBLE QUOTE",
+      "to": "\""
+    },
+    {
+      "from": "”",
+      "name": "RIGHT DOUBLE QUOTE",
+      "to": "\""
+    },
+    {
+      "from": "…",
+      "name": "HORIZONTAL ELLIPSIS",
+      "to": "..."
+    },
+    {
+      "from": "′",
+      "name": "PRIME",
+      "to": "'"
+    },
+    {
+      "from": "·",
+      "name": "MIDDLE DOT",
+      "to": "-"
+    },
+    {
+      "from": "•",
+      "name": "BULLET",
+      "to": "-"
+    },
+    {
+      "from": "→",
+      "name": "RIGHTWARDS ARROW",
+      "to": "->"
+    }
+  ],
+  "words": [
+    {
+      "find": "profundizar en",
+      "replace": "ver",
+      "family": "verbos"
+    },
+    {
+      "find": "sumergirnos en",
+      "replace": "ver",
+      "family": "verbos"
+    },
+    {
+      "find": "sumergirse en",
+      "replace": "entrar en",
+      "family": "verbos"
+    },
+    {
+      "find": "adentrarnos en",
+      "replace": "ver",
+      "family": "verbos"
+    },
+    {
+      "find": "potenciar",
+      "replace": "mejorar",
+      "family": "verbos"
+    },
+    {
+      "find": "potencia",
+      "replace": "mejora",
+      "family": "verbos"
+    },
+    {
+      "find": "apalancar",
+      "replace": "usar",
+      "family": "verbos"
+    },
+    {
+      "find": "aprovechar al máximo",
+      "replace": "usar bien",
+      "family": "verbos"
+    },
+    {
+      "find": "optimizar",
+      "replace": "mejorar",
+      "family": "verbos"
+    },
+    {
+      "find": "impulsar",
+      "replace": "mover",
+      "family": "verbos"
+    },
+    {
+      "find": "fomentar",
+      "replace": "promover",
+      "family": "verbos"
+    },
+    {
+      "find": "empoderar",
+      "replace": "dar poder a",
+      "family": "verbos"
+    },
+    {
+      "find": "revolucionar",
+      "replace": "cambiar",
+      "family": "verbos"
+    },
+    {
+      "find": "desbloquear",
+      "replace": "abrir",
+      "family": "verbos"
+    },
+    {
+      "find": "catapultar",
+      "replace": "subir",
+      "family": "verbos"
+    },
+    {
+      "find": "transformador",
+      "replace": "que cambia las cosas",
+      "family": "adjetivos"
+    },
+    {
+      "find": "transformadora",
+      "replace": "que cambia las cosas",
+      "family": "adjetivos"
+    },
+    {
+      "find": "innovador",
+      "replace": "nuevo",
+      "family": "adjetivos"
+    },
+    {
+      "find": "innovadora",
+      "replace": "nueva",
+      "family": "adjetivos"
+    },
+    {
+      "find": "robusto",
+      "replace": "sólido",
+      "family": "adjetivos"
+    },
+    {
+      "find": "robusta",
+      "replace": "sólida",
+      "family": "adjetivos"
+    },
+    {
+      "find": "fluido",
+      "replace": "simple",
+      "family": "adjetivos"
+    },
+    {
+      "find": "crucial",
+      "replace": "clave",
+      "family": "adjetivos"
+    },
+    {
+      "find": "fundamental",
+      "replace": "clave",
+      "family": "adjetivos"
+    },
+    {
+      "find": "vital",
+      "replace": "clave",
+      "family": "adjetivos"
+    },
+    {
+      "find": "integral",
+      "replace": "completo",
+      "family": "adjetivos"
+    },
+    {
+      "find": "holístico",
+      "replace": "completo",
+      "family": "adjetivos"
+    },
+    {
+      "find": "holística",
+      "replace": "completa",
+      "family": "adjetivos"
+    },
+    {
+      "find": "vanguardista",
+      "replace": "nuevo",
+      "family": "adjetivos"
+    },
+    {
+      "find": "de vanguardia",
+      "replace": "nuevo",
+      "family": "adjetivos"
+    },
+    {
+      "find": "disruptivo",
+      "replace": "distinto",
+      "family": "adjetivos"
+    },
+    {
+      "find": "disruptiva",
+      "replace": "distinta",
+      "family": "adjetivos"
+    },
+    {
+      "find": "sin precedentes",
+      "replace": "nunca visto",
+      "family": "adjetivos"
+    },
+    {
+      "find": "inigualable",
+      "replace": "muy bueno",
+      "family": "adjetivos"
+    },
+    {
+      "find": "invaluable",
+      "replace": "muy útil",
+      "family": "adjetivos"
+    },
+    {
+      "find": "meticuloso",
+      "replace": "cuidadoso",
+      "family": "adjetivos"
+    },
+    {
+      "find": "meticulosamente",
+      "replace": "con cuidado",
+      "family": "adjetivos"
+    },
+    {
+      "find": "apasionante",
+      "replace": "interesante",
+      "family": "adjetivos"
+    },
+    {
+      "find": "apasionado por",
+      "replace": "me gusta",
+      "family": "adjetivos"
+    },
+    {
+      "find": "apasionada por",
+      "replace": "me gusta",
+      "family": "adjetivos"
+    },
+    {
+      "find": "sinergia",
+      "replace": "trabajo en conjunto",
+      "family": "sustantivos"
+    },
+    {
+      "find": "ecosistema",
+      "replace": "entorno",
+      "family": "sustantivos"
+    },
+    {
+      "find": "paradigma",
+      "replace": "modelo",
+      "family": "sustantivos"
+    },
+    {
+      "find": "panorama",
+      "replace": "situación",
+      "family": "sustantivos"
+    },
+    {
+      "find": "ámbito",
+      "replace": "campo",
+      "family": "sustantivos"
+    },
+    {
+      "find": "piedra angular",
+      "replace": "base",
+      "family": "sustantivos"
+    },
+    {
+      "find": "pilar fundamental",
+      "replace": "base",
+      "family": "sustantivos"
+    },
+    {
+      "find": "hoja de ruta",
+      "replace": "plan",
+      "family": "sustantivos"
+    },
+    {
+      "find": "un sinfín de",
+      "replace": "muchos",
+      "family": "sustantivos"
+    },
+    {
+      "find": "una plétora de",
+      "replace": "muchos",
+      "family": "sustantivos"
+    },
+    {
+      "find": "un abanico de",
+      "replace": "varios",
+      "family": "sustantivos"
+    },
+    {
+      "find": "gama de",
+      "replace": "variedad de",
+      "family": "sustantivos"
+    },
+    {
+      "find": "viaje",
+      "replace": "camino",
+      "family": "sustantivos"
+    },
+    {
+      "find": "travesía",
+      "replace": "camino",
+      "family": "sustantivos"
+    },
+    {
+      "find": "testimonio de",
+      "replace": "prueba de",
+      "family": "sustantivos"
+    },
+    {
+      "find": "además",
+      "replace": "también",
+      "family": "conectores"
+    },
+    {
+      "find": "asimismo",
+      "replace": "también",
+      "family": "conectores"
+    },
+    {
+      "find": "por consiguiente",
+      "replace": "así que",
+      "family": "conectores"
+    },
+    {
+      "find": "en consecuencia",
+      "replace": "así que",
+      "family": "conectores"
+    },
+    {
+      "find": "no obstante",
+      "replace": "pero",
+      "family": "conectores"
+    },
+    {
+      "find": "sin embargo",
+      "replace": "pero",
+      "family": "conectores"
+    },
+    {
+      "find": "cabe destacar que",
+      "replace": "",
+      "family": "conectores"
+    },
+    {
+      "find": "cabe mencionar que",
+      "replace": "",
+      "family": "conectores"
+    },
+    {
+      "find": "es importante destacar que",
+      "replace": "",
+      "family": "conectores"
+    },
+    {
+      "find": "vale la pena mencionar que",
+      "replace": "",
+      "family": "conectores"
+    },
+    {
+      "find": "en última instancia",
+      "replace": "al final",
+      "family": "conectores"
+    },
+    {
+      "find": "en esencia",
+      "replace": "en el fondo",
+      "family": "conectores"
+    },
+    {
+      "find": "en conclusión",
+      "replace": "",
+      "family": "conectores"
+    },
+    {
+      "find": "en resumen",
+      "replace": "",
+      "family": "conectores"
+    },
+    {
+      "find": "con el fin de",
+      "replace": "para",
+      "family": "conectores"
+    },
+    {
+      "find": "a fin de",
+      "replace": "para",
+      "family": "conectores"
+    },
+    {
+      "find": "en lo que respecta a",
+      "replace": "sobre",
+      "family": "conectores"
+    },
+    {
+      "find": "en cuanto a",
+      "replace": "sobre",
+      "family": "conectores"
+    },
+    {
+      "find": "una amplia gama de",
+      "replace": "muchos",
+      "family": "conectores"
+    }
+  ],
+  "phrases": [
+    {
+      "find": "en el mundo acelerado de hoy",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "en el vertiginoso mundo actual",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "en la era digital",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "en el panorama actual",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "en constante evolución",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "en un mundo cada vez más",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "seamos honestos",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "seamos sinceros",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "imagina un mundo donde",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "no es ningún secreto que",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "todos hemos estado ahí",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "deja que eso se asiente",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "léelo de nuevo",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "vuelve a leerlo",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "la elección es tuya",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "para reflexionar",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "el futuro ya está aquí",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "¿qué opinas?",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "déjalo en los comentarios",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "al final del día",
+      "replace": "al final",
+      "family": "frases"
+    },
+    {
+      "find": "mover la aguja",
+      "replace": "cambiar algo",
+      "family": "frases"
+    },
+    {
+      "find": "tuve la oportunidad de",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "me complace anunciar",
+      "replace": "anuncio",
+      "family": "frases"
+    },
+    {
+      "find": "estoy emocionado de compartir",
+      "replace": "comparto",
+      "family": "frases"
+    },
+    {
+      "find": "estoy emocionada de compartir",
+      "replace": "comparto",
+      "family": "frases"
+    },
+    {
+      "find": "me llena de orgullo",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "sin más preámbulos",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "abróchate el cinturón",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "la dura verdad es",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "alerta de spoiler",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "de nada",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "guarda esta publicación",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "¿quién se suma?",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "un antes y un después",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "marcar la diferencia",
+      "replace": "cambiar algo",
+      "family": "frases"
+    },
+    {
+      "find": "salir de la zona de confort",
+      "replace": "",
+      "family": "frases"
+    },
+    {
+      "find": "el cielo es el límite",
+      "replace": "",
+      "family": "frases"
+    }
+  ],
+  "structures": [
+    {
+      "id": "no-solo",
+      "regex": "(?i)\\bno (?:es )?(?:solo|sólo|solamente) [^.!?\\n]{2,60}[,.;] (?:es|sino)\\b",
+      "name": "\"No es solo X, es Y\"",
+      "fix": "Di lo que de verdad quieres decir. Borra la mitad de preparación."
+    },
+    {
+      "id": "no-solo-sino",
+      "regex": "(?i)\\bno (?:solo|sólo|solamente)\\b[^.!?\\n]{2,80}\\bsino (?:también|que)\\b",
+      "name": "\"No solo X sino también Y\"",
+      "fix": "Divide en dos frases o quita la parte débil."
+    },
+    {
+      "id": "no-se-trata",
+      "regex": "(?i)\\bno se trata de [^.!?\\n]{2,60}[.,;] se trata de\\b",
+      "name": "\"No se trata de X. Se trata de Y.\"",
+      "fix": "Empieza con Y. La reversa es la señal."
+    },
+    {
+      "id": "el-resultado",
+      "regex": "(?i)^\\s*¿?(?:el resultado|lo mejor|la clave|el truco|la trampa|lo peor)\\?\\s*$",
+      "name": "Pregunta retórica de una línea",
+      "fix": "Respóndela en la misma frase en vez de montar un 'reveal'."
+    },
+    {
+      "id": "lo-que-aprendi",
+      "regex": "(?i)\\besto es lo que aprend[ií]\\b|\\blo que aprend[ií] fue\\b|\\bte cuento lo que aprend[ií]\\b",
+      "name": "\"Esto es lo que aprendí\"",
+      "fix": "Di la lección directo. Sin anunciarla."
+    },
+    {
+      "id": "triada",
+      "regex": "(?i)\\b\\w+, \\w+ y \\w+\\.",
+      "name": "Tríada (regla de tres)",
+      "fix": "Dos elementos o cuatro. Tres es el ritmo por defecto del modelo."
+    },
+    {
+      "id": "rocket",
+      "regex": "[\\U0001F680\\U0001F525\\U0001F4A1✨\\U0001F3AF\\U0001F64C\\U0001F4AA]",
+      "name": "Emoji cohete/fuego/foco/brillos/diana/manos/brazo",
+      "fix": "Un emoji como máximo, y no de estos."
+    },
+    {
+      "id": "hashtag-wall",
+      "regex": "(?:#\\w+[ \\t]*){5,}",
+      "name": "Muro de hashtags (5+)",
+      "fix": "Tres hashtags máximo."
+    },
+    {
+      "id": "como-ia",
+      "regex": "(?i)\\bcomo (?:una )?(?:ia|inteligencia artificial|modelo de lenguaje)\\b",
+      "name": "Autorreferencia del modelo",
+      "fix": "Borra la frase."
+    },
+    {
+      "id": "en-resumen",
+      "regex": "(?i)^\\s*(?:en resumen|en conclusión|para concluir|en definitiva)\\b",
+      "name": "Cierre de ensayo",
+      "fix": "Un post no necesita párrafo de conclusión."
+    },
+    {
+      "id": "cebo",
+      "regex": "(?i)(?:¿(?:estás de acuerdo|qué opinas|tú qué piensas|quién más|me equivoco)\\?)\\s*$",
+      "name": "Cebo de interacción reflejo",
+      "fix": "Haz una pregunta que solo este post podría hacer."
+    },
+    {
+      "id": "emocionado",
+      "regex": "(?i)^\\s*(?:me complace|estoy (?:muy )?(?:feliz|emocionad[oa]|orgullos[oa]) de (?:anunciar|compartir))",
+      "name": "Arranque de anuncio corporativo",
+      "fix": "Empieza por el dato o la escena, no por tu emoción."
+    }
+  ]
+}
