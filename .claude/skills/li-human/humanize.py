@@ -151,9 +151,6 @@ def pass_lexical(text, lex):
     # a splice ("is important, also, it's proof"). Promote it to a full stop.
     text = re.sub(r",\s*(also|so|still|basically|in the end)\s*,\s*",
                   lambda m: ". " + m.group(1)[0].upper() + m.group(1)[1:] + ", ", text)
-    # A deleted phrase at the start of a sentence leaves it lowercase: fix it.
-    text = re.sub(r"(^|[.!?]\s+|[¿¡])([a-záéíóúñü])",
-                  lambda m: m.group(1) + m.group(2).upper(), text, flags=re.MULTILINE)
     return text, hits
 
 

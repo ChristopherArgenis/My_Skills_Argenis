@@ -25,20 +25,6 @@ plain-English replacements, 17 invisible character classes, 11 typographic
 substitutions, and 11 structural tells. It is meant to be edited. If the user
 has a word they always use that the lexicon strips, remove it from the file.
 
-## Spanish drafts (added in this repo)
-
-If the draft is in Spanish, pass the Spanish lexicon to both scripts:
-
-```bash
-python3 humanize.py draft.txt --lexicon slop_es.json -o clean.txt --report
-python3 detect.py draft.txt clean.txt --lexicon slop_es.json
-```
-
-`slop_es.json` declares `"lang": "es"`, which makes `detect.py` count
-accented words correctly, use Spanish personal pronouns, and drop the
-apostrophe-contraction signal from VOICE (Spanish has none). Spanish keeps
-`¿ ¡ « »`; only the em dash (raya) is converted.
-
 ## What gets fixed automatically
 
 **1. Invisible characters.** Zero-width spaces and joiners, word joiners,

@@ -33,13 +33,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LEX = os.path.join(HERE, "slop.json")
 
 SENT_RE = re.compile(r"[^.!?\n]+[.!?]*")
-WORD_RE = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ']+")
+WORD_RE = re.compile(r"[A-Za-z']+")
 CONTRACTIONS = re.compile(r"\b\w+'(?:s|t|re|ve|ll|d|m)\b", re.IGNORECASE)
 PRONOUNS = re.compile(r"\b(i|me|my|mine|we|us|our|you|your)\b", re.IGNORECASE)
-# Spanish voice markers (used when the lexicon declares "lang": "es").
-PRONOUNS_ES = re.compile(r"\b(yo|me|mi|mis|m[ií]o|nosotros|nosotras|nos|nuestro|nuestra|nuestros|nuestras|t[uú]|te|ti|tus|usted|ustedes|su|sus)\b", re.IGNORECASE)
 NUMBERS = re.compile(r"\b\d[\d,.]*%?\b|\$\d")
-PROPER = re.compile(r"(?<![.!?¿¡]\s)(?<!^)\b[A-ZÁÉÍÓÚÑ][a-záéíóúñü]{2,}\b", re.MULTILINE)
+PROPER = re.compile(r"(?<![.!?]\s)(?<!^)\b[A-Z][a-z]{2,}\b", re.MULTILINE)
 
 
 def clamp(n):
@@ -126,9 +124,8 @@ def check_voice(text, lex):
     if len(w) < 25:
         return 50.0, "too short to judge"
     per100 = 100 / len(w)
-    spanish = lex.get("lang") == "es"
     contractions = len(CONTRACTIONS.findall(text)) * per100
-    person = len((PRONOUNS_ES if spanish else PRONOUNS).findall(text)) * per100
+    person = len(PRONOUNS.findall(text)) * per100
     tells = 0
     names = []
     for s in lex["structures"]:
@@ -141,14 +138,9 @@ def check_voice(text, lex):
             names.append(s["id"])
     bullets = [len(b.split()) for b in re.findall(r"(?m)^\s*[-*•]\s+(.+)$", text)]
     uniform = (len(bullets) >= 3 and statistics.pstdev(bullets) < 1.6)
-    if spanish:
-        # Spanish has no apostrophe contractions: weight person and tells only.
-        score = (scale(person, human=8.0, machine=1.0) * 0.60
-                 + clamp(100 - tells * 22) * 0.40)
-    else:
-        score = (scale(contractions, human=3.0, machine=0.0) * 0.35
-                 + scale(person, human=8.0, machine=1.0) * 0.35
-                 + clamp(100 - tells * 22) * 0.30)
+    score = (scale(contractions, human=3.0, machine=0.0) * 0.35
+             + scale(person, human=8.0, machine=1.0) * 0.35
+             + clamp(100 - tells * 22) * 0.30)
     if uniform:
         score -= 12
         names.append("uniform-bullets")

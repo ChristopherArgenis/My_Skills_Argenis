@@ -1,52 +1,52 @@
-# voice.md (perfil de voz para LinkedIn)
+# voice.md
 
-Todas las skills `li-*` leen este archivo antes de escribir. Diez minutos aquí
-son la diferencia entre borradores que publicas y borradores que reescribes.
+Fill this in (it lives at `linkedin/voice.md` in this repo). Every skill in the
+pack reads it. Ten minutes here is the difference between drafts you post and
+drafts you rewrite.
 
-Atajo: pega tres de tus publicaciones en Claude y di
-"escribe mi linkedin/voice.md a partir de estas".
-
-> Estado: **SIN LLENAR**. Mientras esté vacío, `/li-post` pedirá tres posts tuyos antes de escribir.
+If you would rather not fill it in by hand, paste three of your own posts into
+Claude and say "write my voice.md from these". That works better than guessing
+at the answers.
 
 ---
 
-## Quién soy
+## Who I am
 
-- **Nombre:**
-- **Qué hago, en una frase:**
-- **Para quién escribo:** (concreto: "coordinadores de carrera en universidades públicas", no "profesionales")
-- **Qué ofrezco / qué busco** (empleo, clientes, colaboraciones, difusión de proyectos):
-- **Idioma de los posts:** (español / inglés / ambos)
+- **Name:**
+- **What I do, in one sentence:**
+- **Who I am writing for:** (be specific: "agency owners doing $1-5M", not "professionals")
+- **What I sell:**
 
-## Cómo sueno
+## What I sound like
 
-- **Tres posts míos que suenan más a mí:** (pégalos o enlázalos)
-- **Palabras que sí uso:**
-- **Palabras que nunca usaría:**
-- **Largo de frases:** (cortas y directas / mixto / largas)
-- **Tuteo o usted:**
-- **Groserías:** (sí / leves / no)
-- **Emoji:** (nunca / uno, rara vez / libremente)
+- **Three of my own posts that sound most like me:** (paste them, or link them)
+- **Words I actually use:**
+- **Words I would never use:**
+- **Sentence length:** (short and punchy / mixed / long and considered)
+- **Do I swear:** (yes / mild / no)
+- **Emoji:** (never / one, rarely / freely)
+- **Contractions:** (yes - almost always yes)
 
-## Mis posturas
+## My positions
 
-Tres a cinco cosas que creo y que parte de mi audiencia no cree. De aquí salen los buenos posts.
+Three to five things I believe that some of my audience does not. These are
+where the good posts come from.
 
 1.
 2.
 3.
 
-## Fuera de límites
+## Off limits
 
-- **Temas de los que no publico:**
-- **Personas, instituciones o cifras que no puedo nombrar:**
-- **Afirmaciones que no puedo hacer:** (política institucional, confidencialidad)
+- **Topics I do not post about:**
+- **Clients or numbers I cannot name publicly:**
+- **Claims I am not allowed to make:** (regulated industry, employer policy, NDA)
 
-## Pruebas que puedo usar
+## Proof I can use
 
-Números, resultados e historias reales que firmo con mi nombre. Las skills
-nunca inventan uno: si esta sección está vacía, cada borrador sale con
-`{{tu número}}`.
+Real numbers, outcomes and stories I am happy to put my name on. The skills
+will never invent one, so if this section is empty, every draft comes back
+with `{{your number}}` in it.
 
 -
 -

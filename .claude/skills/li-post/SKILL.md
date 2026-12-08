@@ -53,8 +53,7 @@ ship and why, in one sentence.
 
 **2. Draft the full post** on the strongest hook.
 
-**3. Humanize it.** Run the draft through `/li-human` before showing it
-(Spanish posts: with `--lexicon slop_es.json`). Every
+**3. Humanize it.** Run the draft through `/li-human` before showing it. Every
 post from this skill ships humanized. That is not an optional extra step, it
 is the reason the draft is worth reading.
 

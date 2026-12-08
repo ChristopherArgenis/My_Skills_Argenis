@@ -1,7 +1,7 @@
-# Registro de publicaciones en LinkedIn
+# LinkedIn post log
 
-`/li-post` agrega una fila cuando confirmas un post con "sí"; `/li-comment` anota a quién comentaste.
-`/li-audit` usa este historial para ver qué fórmulas de gancho funcionan.
+`/li-post` appends a row when you confirm a post with "yes"; `/li-comment` notes who you commented on.
+`/li-audit` reads this history to see which hook formulas work.
 
-| fecha | tipo | gancho (#) | primera línea | métricas (impresiones / reacciones / comentarios) |
+| date | type | hook (#) | first line | metrics (impressions / reactions / comments) |
 | --- | --- | --- | --- | --- |

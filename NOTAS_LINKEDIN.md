@@ -2,7 +2,7 @@
 
 Aprendizajes de la skill pack **linkedin-agent-skill** de Jake Schincariol
 (github.com/Jakeschincariol/linkedin-agent-skill, licencia MIT, commit `add2c23`).
-Las 11 skills están copiadas en `.claude/skills/li-*`, así que funcionan solas en
+Las 11 skills están copiadas sin cambios (salvo rutas) en `.claude/skills/li-*`, así que funcionan solas en
 cualquier sesión de Claude Code abierta en este repo (`/li-post`, `/li-human`, etc.).
 
 ## Regla de oro
@@ -58,35 +58,35 @@ Cierre    UNA pregunta específica o UNA instrucción. Nunca ambas.
 - DMs: máximo 20 invitaciones al día; 2 seguimientos (+4 días con algo nuevo, +10 días cierre) y parar.
 - Carruseles: portada de ≤6 palabras, numerar diapositivas (3/10), letra ≥28 px, tu usuario en cada una.
 
-## El humanizador (`/li-human`) — en español
-Se agregó en este repo `slop_es.json` (léxico propio en español) y soporte de español en `detect.py`
-(acentos, pronombres en español, sin la señal de contracciones del inglés).
+## Idioma: publicar en INGLÉS
+Decisión: los posts se publican **en inglés** para llegar a más público. Las skills se dejan
+tal cual el original (en inglés), y el humanizador solo funciona bien con texto en inglés.
+Se puede dar la idea en español y pedir el post final en inglés.
 
+## El humanizador (`/li-human`)
 ```bash
 S=.claude/skills/li-human
-python3 $S/humanize.py borrador.txt --lexicon $S/slop_es.json -o limpio.txt --report
-python3 $S/detect.py borrador.txt limpio.txt --lexicon $S/slop_es.json
+python3 $S/humanize.py draft.txt -o clean.txt --report
+python3 $S/detect.py draft.txt clean.txt
 ```
-- Arregla solo: caracteres invisibles, raya (—) → coma, comillas curvas, y muletillas
-  ("en el mundo acelerado de hoy", "cabe destacar que", "innovador", "sinergia", "potenciar"…).
-- Solo **marca** (hay que reescribir a mano): "No es solo X, es Y", tríadas, "¿El resultado?",
-  muros de hashtags, cebo de interacción, frases de largo uniforme.
+- Arregla solo: caracteres invisibles, raya (—) → coma, comillas curvas, y 113 muletillas de IA
+  (delve, leverage, robust, seamless, crucial, "in today's fast-paced world", "let that sink in"…).
+- Solo **marca** (hay que reescribir a mano): "It's not just X, it's Y", tríadas, "The result?",
+  muros de hashtags, "Thoughts?/Agree?", frases de largo uniforme.
+- Usar contracciones (I'm, don't, we've): la prueba VOICE las premia.
 - Veredicto: 60% promedio + 40% la peor de las 5 pruebas. **PASS** = ≥70 y ninguna <55.
 - Son heurísticas locales, no GPTZero/Turnitin. Nunca prometer "indetectable".
-
-Prueba hecha: un borrador lleno de muletillas pasó de 30.9 a 46.0 solo con el script;
-el resto (VOICE y BURSTINESS) exige reescribir a mano las frases marcadas y variar el largo.
 
 ## Archivos de trabajo (persisten en el repo)
 - `linkedin/voice.md` — perfil de voz. **Llenarlo primero** (o pegar 3 posts y pedir que lo genere).
 - `linkedin/log.md` — historial de posts publicados (lo usa `/li-audit`).
 - `linkedin/plan.md` — se crea con `/li-plan`.
-- `linkedin/voice.template.en.md` — plantilla original en inglés.
 
 Los SKILL.md originales apuntaban a `~/.claude/linkedin/`; aquí se cambiaron a `linkedin/`
 porque el contenedor de la nube se borra y el repo no.
 
 ## Conexión con el flujo de video (`NOTAS_EDICION.md`)
-- Un video terminado → transcribir con `faster-whisper` → `/li-repurpose` para sacar 4-6 posts.
+- Un video terminado → transcribir con `faster-whisper` → `/li-repurpose` para sacar 4-6 posts en inglés
+  (si el video está en español, la transcripción sirve igual como materia prima).
 - Para LinkedIn, el video nativo se sube a mano; el texto arriba del video sigue siendo el gancho.
 - Carruseles: mismo truco de HTML → PDF (Chromium headless `--print-to-pdf`), 1080×1350.
