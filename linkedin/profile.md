@@ -23,7 +23,7 @@ PROFILE SCORE  ~10/100  (estimate)
 
 Fix in this order. Each step is one paste.
 
-## 1. Headline (220 chars max) — pick one
+## 1. Headline (220 chars max) | pick one
 
 ```
 Data Science student (graduating {{2027}}) | Python & Machine Learning: text classification, report automation | Open to Data Analyst roles, Mexico or remote
@@ -66,16 +66,16 @@ If you're hiring for data roles, or want to talk about a dataset, message me or 
 ## 4. Experience entries
 
 ```
-Professional Internship — {{organization}}            {{dates}}
+Professional Internship | {{organization}}            {{dates}}
 {{one line of scope}}
 - {{outcome with number}}
 - {{outcome with number}}
 
-Report Automation (Social service / project) — UNAM    {{dates}}
+Report Automation (Social service / project) | UNAM    {{dates}}
 Built applications that automate {{which}} reports.
 - Reduced {{task}} from {{X}} to {{Y}}
 
-Research Assistant — Mexican Sign Language retrieval — {{CICESE?}}   {{dates}}
+Research Assistant | Mexican Sign Language retrieval | {{CICESE?}}   {{dates}}
 - {{what you built / dataset size / result}}
 
 Freelance Data & Python Developer                      {{dates}}
@@ -84,12 +84,12 @@ Freelance Data & Python Developer                      {{dates}}
 
 ## 5. Skills (top 3 pinned)
 
-Data Analysis · Python · Machine Learning. Then SQL, pandas, scikit-learn, Data Visualization.
+Data Analysis | Python | Machine Learning. Then SQL, pandas, scikit-learn, Data Visualization.
 
 ## 6. Banner
 
 One line + contact, 1584x396:
-`Data Analyst · Python · Machine Learning — open to work (MX & remote) · {{github or email}}`
+`Data Analyst | Python | Machine Learning | open to work (MX & remote) | {{github or email}}`
 (I can generate it as a PNG if you want.)
 
 ## 7. Settings
