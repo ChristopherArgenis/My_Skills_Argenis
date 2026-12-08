@@ -5,25 +5,32 @@
 Junior Data Analyst in the making | Built an ML model that routes bank customer issues by category | Python, ML, automation | Graduating Aug 2027, open to remote
 ```
 
-## 2. About (humanizer: 76.8 PASS, 1,130 chars)
+## 2. About (v2, more human; humanizer 76.5 PASS, 1,903 chars)
 ```
-I take data from messy and raw to a model that makes a decision, then automate the reporting so nobody has to do it by hand. Raw data in, decisions out.
+I'm the person who gets curious when a dataset looks messy. Give me raw data and a question, and I'll stay with it until there's a model that answers it, and a report nobody has to build by hand again.
 
-I'm in the last semester of my B.S. in Data Science (graduating August 2027) and I'm looking for my first Data Analyst role, in Mexico or remote.
+I'm in my last semester of Data Science, graduating in August 2027, and I'm looking for my first Data Analyst role, in Mexico or remote, where I can keep doing exactly that with real data and real stakes.
 
-What I've built:
-- A text classification model that predicts the category of bank customers' problems, so each ticket goes straight to the right team instead of a general queue.
-- Report automation apps at UNAM that replaced manual report building.
-- An information retrieval project for Mexican Sign Language (LSM) at CICESE.
-- A pipeline that turns a script into a finished narrated video with Python, ffmpeg, text-to-speech and Whisper.
-- A YouTube channel where I explain data and programming topics.
+My favorite moment in any project is the first time a model predicts something right on data it has never seen. It never gets old.
 
-Stack: Python (pandas, NumPy, scikit-learn), machine learning, data cleaning and visualization.
+Getting there is mostly the unglamorous part: cleaning, questioning the labels, trying the simple version first. I've learned to enjoy that part too, because that's where most projects are won or lost.
 
-I've also done freelance work, finished my professional internship and social service, and given talks at my university.
+Some of what I've built:
+- A model that reads bank customers' problems and predicts their category, so each one reaches the right team instead of waiting in a general queue.
+- Python apps at UNAM that automate reports people used to put together by hand.
+- An information retrieval project for Mexican Sign Language (LSM) at CICESE. It reminded me that data is about people first.
+- A pipeline that turns a script into a narrated video with Python, ffmpeg, text-to-speech and Whisper.
 
-If you're hiring for data roles, or you have a dataset worth talking about, send me a message. I reply.
+Outside of that, I run a YouTube channel where I explain data and programming the way I wish someone had explained it to me. Teaching is how I check that I really understand something. If I can't explain it simply, I go back.
+
+I haven't worked at a big-name company yet. That's fair to say. What I bring is the habit of finishing things, asking why before how, and learning fast. I've done freelance work, finished my internship and social service, and given talks at my university.
+
+If you're hiring for data roles, or you just have a dataset worth talking about, send me a message. I always reply.
+
+Tools I use most: Python, pandas, NumPy, scikit-learn, Jupyter and Git.
 ```
+
+Top skills (About section, 5 max): Data Analysis, Python, Machine Learning, Data Cleaning, Natural Language Processing (NLP)
 
 ## 3. Experience (title / organization / description)
 - Data Science Intern | {{organization}} | {{dates}}: description: one line of what you did + 1-2 results.
@@ -41,8 +48,10 @@ If you're hiring for data roles, or you have a dataset worth talking about, send
 ## 5. Featured
 GitHub (ML repo), YouTube channel. Add the bank post after Dec 15.
 
-## 6. Skills (pin top 3)
-Data Analysis, Python, Machine Learning | then: pandas, scikit-learn, Data Cleaning, Data Visualization, Natural Language Processing (NLP), SQL (only if you use it)
+## 6. Skills / Aptitudes
+Technical: Data Analysis, Python, Machine Learning, Data Cleaning, Natural Language Processing (NLP), pandas, NumPy, scikit-learn, Data Visualization, Text Classification, Process Automation, Jupyter, Git
+Human: Technical Communication, Public Speaking, Teaching, Problem Solving, Self-directed Learning
+Add only if true: SQL, Power BI, Tableau, Excel, TensorFlow/PyTorch
 
 ## 7. Settings
 - Open to work: Recruiters only | Data Analyst, Junior Data Scientist, Python Developer | Mexico + Remote | Full-time, Internship
