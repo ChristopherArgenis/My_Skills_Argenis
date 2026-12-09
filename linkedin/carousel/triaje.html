@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>TRIAJE carousel</title>
+<style>
+@page { size: 1080px 1350px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --g:#0f5132; --g2:#1b6b45; --gold:#c8922a; --ink:#17221c; --mut:#5b6b62; --bg:#f7f5ef; --line:#e2ddd0; }
+body { font-family: Inter, sans-serif; color: var(--ink); }
+section { width:1080px; height:1350px; position:relative; overflow:hidden; background:var(--bg);
+  padding:110px 90px 150px; page-break-after:always; display:flex; flex-direction:column; }
+section.dark { background:var(--g); color:#fff; }
+.kick { font-size:28px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin-bottom:34px; }
+h1 { font-family:"Inter Display",Inter,sans-serif; font-size:96px; line-height:1.02; font-weight:800; letter-spacing:-.02em; }
+h2 { font-family:"Inter Display",Inter,sans-serif; font-size:72px; line-height:1.06; font-weight:800; letter-spacing:-.015em; margin-bottom:44px; }
+p, li { font-size:40px; line-height:1.38; }
+.lead { font-size:44px; line-height:1.3; margin-top:40px; }
+.mut { color:var(--mut); }
+.dark .mut { color:#cfe0d6; }
+.gold { color:var(--gold); }
+.foot { position:absolute; left:90px; right:90px; bottom:56px; display:flex; justify-content:space-between;
+  font-size:26px; color:var(--mut); border-top:2px solid var(--line); padding-top:22px; }
+.dark .foot { color:#cfe0d6; border-color:#2f7a56; }
+.big { font-family:"Inter Display",Inter,sans-serif; font-size:150px; font-weight:800; line-height:1; color:var(--g); letter-spacing:-.03em; }
+.dark .big { color:var(--gold); }
+.card { background:#fff; border:2px solid var(--line); border-radius:22px; padding:36px 40px; }
+.row { display:flex; gap:28px; align-items:stretch; }
+.quote { font-size:48px; line-height:1.3; font-style:italic; border-left:10px solid var(--gold); padding-left:36px; margin:40px 0; }
+.bar { display:flex; align-items:center; gap:24px; margin:17px 0; font-size:32px; }
+.bar .lab { width:330px; text-align:right; }
+.bar .b { height:54px; border-radius:8px; background:#b9cbbf; display:flex; align-items:center; justify-content:flex-end; padding-right:16px; font-weight:700; color:var(--ink); }
+.bar .b.win { background:var(--g); color:#fff; }
+.bar .b.nn { background:#e3c890; }
+.num { font-family:"Inter Display",Inter,sans-serif; font-size:84px; font-weight:800; color:var(--g); line-height:1; }
+.step { display:flex; gap:30px; align-items:flex-start; margin:44px 0; }
+.step .n { flex:none; width:76px; height:76px; border-radius:50%; background:var(--gold); color:#fff; font-size:40px; font-weight:800; display:flex; align-items:center; justify-content:center; }
+code { font-family:"JetBrains Mono",monospace; font-size:32px; background:#fff; border:2px solid var(--line); border-radius:10px; padding:4px 12px; }
+.arrow { font-size:60px; color:var(--gold); text-align:center; margin:6px 0; }
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="dark">
+  <div class="kick">NLP project · TRIAJE</div>
+  <h1 style="font-size:124px;margin-top:60px">$4,600 vanished in an ATM.</h1>
+  <p class="lead" style="font-size:50px;margin-top:70px">Somebody has to read that complaint and send it to the right team.<br><br><span class="gold"><b>I trained a model to do the first read.</b></span></p>
+  <p class="mut" style="margin-top:auto;font-size:32px">Swipe →</p>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>1/10</span></div>
+</section>
+
+<!-- 2 STAKE -->
+<section>
+  <div class="kick">The problem</div>
+  <div class="quote">"I deposited $4,600 in the ATM. The screen went black. I still haven't received a credit."</div>
+  <p class="mut" style="font-size:28px;margin-top:-20px">Illustrative complaint, in the style of the CFPB database</p>
+  <div style="margin-top:60px"><span class="num">≈1,414</span> <span style="font-size:40px">complaints a day</span></div>
+  <p style="margin-top:40px">Each one needs two decisions before anyone can help:</p>
+  <div class="row" style="margin-top:30px">
+    <div class="card" style="flex:1"><p class="gold" style="font-weight:800">Level 1</p><p style="font-size:44px;font-weight:800">Which product?</p></div>
+    <div class="card" style="flex:1"><p class="gold" style="font-weight:800">Level 2</p><p style="font-size:44px;font-weight:800">What went wrong?</p></div>
+  </div>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>2/10</span></div>
+</section>
+
+<!-- 3 FUNNEL -->
+<section>
+  <div class="kick">The data</div>
+  <h2>2 million complaints in. 383,944 worth learning from.</h2>
+  <div class="bar"><span class="lab">Raw CFPB data</span><div class="b" style="width:560px">2,023,066</div></div>
+  <div class="bar"><span class="lab">2023–2024 only</span><div class="b" style="width:226px">816,996</div></div>
+  <div class="bar"><span class="lab">No copies, no conflicts</span><div class="b" style="width:118px"></div><span>425,214</span></div>
+  <div class="bar"><span class="lab">≥ 15 real words</span><div class="b win" style="width:106px"></div><span><b>383,944</b></span></div>
+  <p class="mut" style="margin-top:50px">Why only recent years? With the same amount of data, training on 2023 alone predicted 2024 better than training on 2015–2023. A recent example is worth more than an old one.</p>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>3/10</span></div>
+</section>
+
+<!-- 4 SURPRISES -->
+<section>
+  <div class="kick">Before any model</div>
+  <h2>The data surprised me first.</h2>
+  <div class="step"><div class="n">1</div><div><span class="num">21%</span><p>of complaints were word-for-word copies of others. In 2024, 45%.</p></div></div>
+  <div class="step"><div class="n">2</div><div><span class="num">21 → 11</span><p>Products were renamed in 2017 and 2023. 21 names really meant 11 products.</p></div></div>
+  <div class="step"><div class="n">3</div><div><span class="num">60%</span><p>of everything was credit reporting. The smallest class was 50,456× smaller.</p></div></div>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>4/10</span></div>
+</section>
+
+<!-- 5 CLEANING -->
+<section>
+  <div class="kick">Cleaning</div>
+  <h2>Remove the noise. Keep the clues.</h2>
+  <div class="card" style="font-size:34px;line-height:2.1">
+    <code>XX/XX/2019</code> → <code>2019</code><br>
+    <code>XXXX</code> (censored data) → removed<br>
+    <code>openedXXXX</code> → <code>opened</code><br>
+    <code>{$450.00}</code> → <code>$450.00</code><br>
+    <code>not</code>, <code>never</code>, <code>no</code> → <b>kept</b>
+  </div>
+  <p style="margin-top:44px">Negations stay. "Did <b>not</b> receive my deposit" means the opposite without them.</p>
+  <p class="mut" style="margin-top:24px">Then TF-IDF: 2.4 million words and word pairs, cut to the 200,000 most frequent.</p>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>5/10</span></div>
+</section>
+
+<!-- 6 MODELS -->
+<section>
+  <div class="kick">9 models compete · macro F1</div>
+  <h2>The simplest one won.</h2>
+  <div class="bar"><span class="lab"><b>Linear SVM</b></span><div class="b win" style="width:552px">0.789</div></div>
+  <div class="bar"><span class="lab">Logistic regression</span><div class="b" style="width:540px">0.771</div></div>
+  <div class="bar"><span class="lab">MLP (TF-IDF)</span><div class="b nn" style="width:532px">0.760</div></div>
+  <div class="bar"><span class="lab">CNN 1D</span><div class="b nn" style="width:522px">0.746</div></div>
+  <div class="bar"><span class="lab">Embeddings + avg</span><div class="b nn" style="width:522px">0.746</div></div>
+  <div class="bar"><span class="lab">Naive Bayes</span><div class="b" style="width:498px">0.711</div></div>
+  <div class="bar"><span class="lab">kNN (LSA)</span><div class="b" style="width:480px">0.685</div></div>
+  <div class="bar"><span class="lab">BiLSTM</span><div class="b nn" style="width:475px">0.678</div></div>
+  <div class="bar"><span class="lab">Random forest</span><div class="b" style="width:463px">0.662</div></div>
+  <p class="mut" style="margin-top:26px;font-size:30px"><span style="color:#b9cbbf;font-weight:800">■</span> classic &nbsp; <span style="color:#d9b46a;font-weight:800">■</span> neural network &nbsp;·&nbsp; tested on 21,191 complaints</p>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>6/10</span></div>
+</section>
+
+<!-- 7 WHY -->
+<section>
+  <div class="kick">Why simple won</div>
+  <h2>Words mattered more than word order.</h2>
+  <div class="step"><div class="n">1</div><p>Each product has its own vocabulary: <i>escrow</i>, <i>prepaid</i>, <i>overdraft</i>. One straight line per product separates most of them.</p></div>
+  <div class="step"><div class="n">2</div><p>The SVM maximizes the margin, so noisy labels and template letters push it around less.</p></div>
+  <div class="step"><div class="n">3</div><p>The BiLSTM reads word order. Here, order added little, and it took 19× longer to train (on a 40k sample, no GPU).</p></div>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>7/10</span></div>
+</section>
+
+<!-- 8 THRESHOLD -->
+<section class="dark">
+  <div class="kick">The result that matters</div>
+  <div class="big">70%</div>
+  <p class="lead" style="margin-top:20px">of complaints get routed on their own, with <b class="gold">93.2% accuracy</b>.</p>
+  <p class="lead">The doubtful 30% go to a person, with a suggestion.</p>
+  <div class="row" style="margin-top:60px">
+    <div style="flex:1"><div class="big" style="font-size:96px">1,414</div><p class="mut">read by hand today</p></div>
+    <div style="flex:none;font-size:80px;color:var(--gold);align-self:center">→</div>
+    <div style="flex:1"><div class="big" style="font-size:96px">≈424</div><p class="mut">left for the team</p></div>
+  </div>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>8/10</span></div>
+</section>
+
+<!-- 9 ATM RESOLVED -->
+<section>
+  <div class="kick">Back to the ATM</div>
+  <h2>Where did the $4,600 complaint go?</h2>
+  <div class="card"><p class="gold" style="font-weight:800">Level 1 · product</p><p style="font-size:48px;font-weight:800">Bank account</p><p class="mut">margin 1.54 over the 2nd option, well above the threshold</p></div>
+  <div class="arrow">↓</div>
+  <div class="card"><p class="gold" style="font-weight:800">Level 2 · problem</p><p style="font-size:48px;font-weight:800">Managing an account</p></div>
+  <div class="arrow">↓</div>
+  <div class="card" style="background:var(--g);color:#fff;border-color:var(--g)"><p style="font-size:44px;font-weight:800">Sent straight to the accounts team. No human sorting needed.</p></div>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>9/10</span></div>
+</section>
+
+<!-- 10 RECAP + CTA -->
+<section class="dark">
+  <div class="kick">Recap</div>
+  <h2>What TRIAJE taught me</h2>
+  <ul style="list-style:none">
+    <li style="margin:22px 0">→ Look at the data before the model. It changed every decision.</li>
+    <li style="margin:22px 0">→ The simplest model won, and I can explain why.</li>
+    <li style="margin:22px 0">→ 2 levels, like a real service team: product, then problem.</li>
+    <li style="margin:22px 0">→ 70% automated at 93.2%. People keep the hard cases.</li>
+  </ul>
+  <p class="lead" style="margin-top:auto;margin-bottom:40px"><b class="gold">Follow me</b> for more data projects, from raw data to a working model.</p>
+  <div class="foot"><span>Christopher Preciado · Data Science</span><span>10/10</span></div>
+</section>
+</body></html>
