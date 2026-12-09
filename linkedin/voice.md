@@ -28,7 +28,7 @@ Items marked (TO CONFIRM) are inferred; fix them if wrong.
 1. **TRIAJE (Text Mining final project, UABC, Nov 2026).** Hierarchical classifier of US CFPB consumer financial complaints: product (11 classes) then problem. 2,023,066 raw -> 383,944 clean complaints. Linear SVM + TF-IDF macro F1 0.789 beat 8 other models incl. BiLSTM (0.678). Level 2 mean macro F1 0.813. Confidence threshold: 70% auto-routed at 93.2% accuracy (~424 of 1,414 daily left for humans). Source: Reporte_Final_TRIAJE.pdf, Codigo_TRIAJE.zip on Drive.
 2. **Report automation at UNAM.** Applications that automate report generation. ({{what reports, how long before vs after}})
 3. **Mexican Sign Language (LSM) information retrieval at CICESE (Ensenada).** Research project on retrieving information from Mexican Sign Language.
-4. **YouTube channel** for knowledge sharing (data / programming). {{channel name, subscribers, videos}}
+4. **Two YouTube channels.** Spanish: data and programming. English: machine learning (supervised, unsupervised, semi-supervised, reinforcement, deep learning). {{names, URLs, subscribers}}
 5. **Video automation pipeline** (this repo): institutional videos generated with Python, ffmpeg, HyperFrames, Piper TTS and Whisper.
 6. **ML repository** of university and personal machine learning projects. {{GitHub link}}
 

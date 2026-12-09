@@ -79,9 +79,12 @@ Order: 1) TRIAJE carousel (media now; swap for the Dec 15 post once it has engag
 1. Media | `linkedin/carousel/TRIAJE_carousel.pdf`
    Title: `TRIAJE: routing 2M financial complaints with NLP`
    Description: `70% of complaints routed automatically at 93.2% accuracy. Linear SVM beat 8 models, including a BiLSTM. 10 slides.`
-2. Link | {{YouTube channel URL}}
-   Title: `My YouTube channel: data science, explained simply`
-   Description: `I explain data and programming the way I wish someone had explained it to me.`
+2. Link | {{English ML channel URL}}  (Featured: English channel only; recruiters read English)
+   Title: `Machine Learning, explained: my YouTube channel`
+   Description: `Supervised, unsupervised, semi-supervised, reinforcement and deep learning, explained step by step, in English.`
+   Spanish channel: Contact info > Website (type "Other"), and as a second experience entry, not in Featured.
+   Experience entry: Content Creator, Machine Learning | YouTube | Self-employed | Remote
+   `I run two channels: one in English focused on machine learning (supervised, unsupervised, semi-supervised, reinforcement and deep learning) and one in Spanish on data and programming. Teaching is how I check that I really understand something.`
 3. Link (later) | {{portfolio repo URL}}
    Title: `All my data projects, in one place`
    Description: `Code, results and write-ups: NLP, machine learning, automation.`
