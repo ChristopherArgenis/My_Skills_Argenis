@@ -2,7 +2,7 @@
 
 Complaints like this one reach US financial companies about 1,414 times a day. Before anyone can help, someone has to read each one and decide where it goes.
 
-For my Text Mining final project I built TRIAJE, a model that does that first read.
+On November 26 I presented my Text Mining final project at UABC: TRIAJE, a model that does that first read. Here's the short version (full breakdown in the slides).
 
 It works in two steps, like a service team: first the product (bank account, credit card, mortgage...), then the problem (a deposit that never showed up).
 
@@ -23,4 +23,4 @@ Biggest lesson: look at the data before the model. It changed every decision I'd
 
 If you've worked with support tickets: do you route them by product first, or straight to the problem?
 
-#DataScience #NLP #MachineLearning
+#DataScience #Banking #FinTech #OpenToWork
