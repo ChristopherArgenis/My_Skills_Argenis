@@ -73,8 +73,19 @@ What used to be hours of manual editing is now a script I can rerun whenever the
 Python, ffmpeg, Piper TTS, Whisper, HyperFrames, GSAP.
 ```
 
-## 5. Featured
-GitHub (ML repo), YouTube channel. Add the bank post after Dec 15.
+## 5. Featured (v2)
+Order: 1) TRIAJE carousel (media now; swap for the Dec 15 post once it has engagement) 2) YouTube channel (link) 3) Portfolio repo with all projects (link, when it exists).
+
+1. Media | `linkedin/carousel/TRIAJE_carousel.pdf`
+   Title: `TRIAJE: routing 2M financial complaints with NLP`
+   Description: `70% of complaints routed automatically at 93.2% accuracy. Linear SVM beat 8 models, including a BiLSTM. 10 slides.`
+2. Link | {{YouTube channel URL}}
+   Title: `My YouTube channel: data science, explained simply`
+   Description: `I explain data and programming the way I wish someone had explained it to me.`
+3. Link (later) | {{portfolio repo URL}}
+   Title: `All my data projects, in one place`
+   Description: `Code, results and write-ups: NLP, machine learning, automation.`
+Note: the GitHub README for TRIAJE (`linkedin/github/TRIAJE_README.md`) is reusable as the TRIAJE section of the future portfolio repo.
 
 ## 6. Skills / Aptitudes
 Technical: Data Analysis, Python, Machine Learning, Data Cleaning, Natural Language Processing (NLP), pandas, NumPy, scikit-learn, Data Visualization, Text Classification, Process Automation, Jupyter, Git
