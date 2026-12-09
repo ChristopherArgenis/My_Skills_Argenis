@@ -1,0 +1,26 @@
+"I deposited $4,600 in the ATM. The screen went black. I still haven't received a credit."
+
+Complaints like this one reach US financial companies about 1,414 times a day. Before anyone can help, someone has to read each one and decide where it goes.
+
+For my Text Mining final project I built TRIAJE, a model that does that first read.
+
+It works in two steps, like a service team: first the product (bank account, credit card, mortgage...), then the problem (a deposit that never showed up).
+
+I started with 2,023,066 real complaints from the CFPB. The data surprised me before any model did, and I didn't see it coming:
+- 21% were copies
+- the agency had renamed its products twice, so 21 names really meant 11 products
+- credit reporting alone was 60% of everything
+
+Fixing that took more time than training. That's normal, and nobody tells you. After cleaning, 383,944 complaints were left.
+
+Then 9 models competed, from a linear SVM to a BiLSTM. The simplest one won. It's a linear SVM, with a 0.789 macro F1. The BiLSTM got 0.678.
+
+The result I care about most: with a confidence threshold, 70% of complaints get routed on their own with 93.2% accuracy. The doubtful ones go to a person. So instead of reading 1,414 a day, a team reads about 424.
+
+And the ATM complaint? The model sent it to the bank account team, problem "managing an account", with room to spare.
+
+Biggest lesson: look at the data before the model. It changed every decision I'd make after.
+
+If you've worked with support tickets: do you route them by product first, or straight to the problem?
+
+#DataScience #NLP #MachineLearning

@@ -16,8 +16,8 @@ a role" post waits for Jan 6, when recruiters are back and opening new requisiti
 | Fri Dec 11 | engage only | - | 20 min of comments | - |
 
 ## Week 2: Dec 14 - 18 (the flagship)
-| Tue Dec 15 | PROOF | #10 Receipt | Bank issues classifier: the ticket funnel (`drafts/01-bank-classifier.txt`) | **waiting on project data** |
-| Wed Dec 16 | TEACH | #21 Direct Value | The exact cleaning checklist used on the bank issues text. Give it away | after Dec 15 |
+| Tue Dec 15 | PROOF | #9 Cold Open | TRIAJE: the $4,600 ATM complaint, 2M complaints, 70% auto-routed at 93.2% (`drafts/2026-12-15-triaje.txt`) | **ready, 79.0 PASS**. Attach: English carousel from the presentation |
+| Wed Dec 16 | TEACH | #21 Direct Value | The exact cleaning rules used on the CFPB complaints (XXXX censorship, {$amounts}, duplicates, 21->11 products). Give it away | after Dec 15 |
 | Thu Dec 17 | PROOF | #17 Time Anchor | UNAM report automation: "{{report}} used to take {{X}}. Now it takes {{Y}}." | needs: before/after times |
 
 ## Week 3: Dec 21 - 24 (lighter)
