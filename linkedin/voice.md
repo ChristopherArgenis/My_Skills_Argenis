@@ -25,7 +25,7 @@ Items marked (TO CONFIRM) are inferred; fix them if wrong.
 
 ## Projects (the raw material for posts)
 
-1. **Bank problem classifier.** Model that predicts the category of customers' banking problems, so tickets are routed through a funnel to the right team. Also generated banking news summaries for staff. (Org name: {{can it be named?}})
+1. **TRIAJE (Text Mining final project, UABC, Nov 2026).** Hierarchical classifier of US CFPB consumer financial complaints: product (11 classes) then problem. 2,023,066 raw -> 383,944 clean complaints. Linear SVM + TF-IDF macro F1 0.789 beat 8 other models incl. BiLSTM (0.678). Level 2 mean macro F1 0.813. Confidence threshold: 70% auto-routed at 93.2% accuracy (~424 of 1,414 daily left for humans). Source: Reporte_Final_TRIAJE.pdf, Codigo_TRIAJE.zip on Drive.
 2. **Report automation at UNAM.** Applications that automate report generation. ({{what reports, how long before vs after}})
 3. **Mexican Sign Language (LSM) information retrieval at CICESE (Ensenada).** Research project on retrieving information from Mexican Sign Language.
 4. **YouTube channel** for knowledge sharing (data / programming). {{channel name, subscribers, videos}}
@@ -60,7 +60,7 @@ Python and its main ML libraries ({{confirm: pandas, NumPy, scikit-learn, matplo
 
 Real numbers only. Until filled, drafts carry `{{your number}}`.
 
-- Bank classifier: {{accuracy/F1}}, {{n categories}}, {{n tickets}}
+- TRIAJE: macro F1 0.789 (11 products), 93.2% accuracy on the 70% auto-routed, 2M complaints explored, 21.1% duplicates found
 - UNAM automation: {{hours per report before -> after}}
 - YouTube: {{subscribers / views}}
 - Certifications: {{count}}

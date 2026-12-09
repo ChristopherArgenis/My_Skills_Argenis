@@ -2,7 +2,7 @@
 
 ## 1. Headline
 ```
-Junior Data Analyst in the making | Built an ML model that routes bank customer issues by category | Python, ML, automation | Graduating Aug 2027, open to remote
+Junior Data Analyst in the making | Built an NLP model that auto-routes 70% of financial complaints at 93% accuracy | Python, ML, automation | Graduating Aug 2027, open to remote
 ```
 
 ## 2. About (v2, more human; humanizer 76.5 PASS, 1,903 chars)
@@ -16,7 +16,7 @@ My favorite moment in any project is the first time a model predicts something r
 Getting there is mostly the unglamorous part: cleaning, questioning the labels, trying the simple version first. I've learned to enjoy that part too, because that's where most projects are won or lost.
 
 Some of what I've built:
-- A model that reads bank customers' problems and predicts their category, so each one reaches the right team instead of waiting in a general queue.
+- A model that reads consumer financial complaints and routes each one to the right team. 70% get sorted automatically with 93.2% accuracy.
 - Python apps at UNAM that automate reports people used to put together by hand.
 - An information retrieval project for Mexican Sign Language (LSM) at CICESE. It reminded me that data is about people first.
 - A pipeline that turns a script into a narrated video with Python, ffmpeg, text-to-speech and Whisper.
@@ -43,17 +43,24 @@ Top skills (About section, 5 max): Data Analysis, Python, Machine Learning, Data
 
 ## 4. Projects (v2)
 
-### Bank Issues Classifier: routing customer problems with NLP
+### TRIAJE: Hierarchical Classification of Financial Complaints (NLP)
+Dates: Aug 2026 - Nov 2026 (adjust) | Associated with: UABC | Skills: Natural Language Processing (NLP), Machine Learning, Text Classification, Data Cleaning, Python
 ```
-Banks receive a constant stream of customer problems, and someone has to read each one just to decide who should handle it. I built a model that does that first read.
+Behind every complaint there's a person waiting for an answer. Before anyone can help them, someone has to read the complaint and decide where it goes. I wanted to see how much of that first read a model could take off people's hands.
 
-It takes the text of a customer's problem and predicts its category, so the ticket goes straight to the right team. Think of it as a funnel: raw complaints in, sorted tickets out.
+TRIAJE sorts consumer financial complaints in two steps, the way a service team works: first the product (credit card, mortgage, bank account...), then the specific problem.
 
-Most of the work was the data: cleaning messy text, tightening categories that overlapped, and testing a simple baseline before anything complex. I also used the pipeline to generate short banking news summaries for staff, so they could see what customers were reporting.
+I started with 2,023,066 real complaints from the US Consumer Financial Protection Bureau. Before training anything, I looked at the raw data. It changed the plan. Labels had been renamed over the years, 21.1% of the texts were copies, and the biggest class was 50,456 times larger than the smallest. After cleaning, 383,944 complaints were left.
 
-Python, pandas, scikit-learn, NLP.
+I compared 9 models, from classic ones to a BiLSTM. The simplest one won. That surprised me. A linear SVM on TF-IDF reached a 0.789 macro F1, ahead of every neural network (the BiLSTM got 0.678).
+
+The part I'm proudest of: with a confidence threshold, 70% of complaints get routed on their own with 93.2% accuracy, and only the doubtful ones go to a person. At about 1,414 complaints a day, that's roughly 424 left to review instead of all of them.
+
+What I learned: look at the data before the model. And the best model is the one you can explain to the people who'll use it and defend step by step.
+
+Python, pandas, scikit-learn, Keras/TensorFlow, NLP. Final project for Text Mining, UABC (Nov 2026).
 ```
-Add when available: accuracy/F1, number of categories, number of tickets (raises the humanizer SPECIFICITY score).
+Source: Reporte_Final_TRIAJE.pdf + Codigo_TRIAJE.zip (Drive). All numbers come from the report.
 
 ### Automated Video Pipeline: from script to narrated video
 ```
