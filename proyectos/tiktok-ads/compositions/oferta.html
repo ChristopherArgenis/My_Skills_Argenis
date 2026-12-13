@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #f6efe7; font-family: "Montserrat", sans-serif; color: #2a0d12; overflow: hidden; }
+    #of-q { position: absolute; left: 140px; top: 310px; width: 740px; font-weight: 800; font-size: 56px; line-height: 1.12; }
+    #of-big { position: absolute; left: 140px; top: 530px; width: 740px; font-family: "Archivo Black", sans-serif; font-size: 108px; line-height: 1; color: #7a1f2b; }
+    .of-step { position: absolute; left: 130px; width: 640px; display: flex; align-items: center; gap: 28px; }
+    .of-n { flex: 0 0 92px; height: 92px; border-radius: 50%; background: #7a1f2b; color: #f6efe7; font-family: "Archivo Black", sans-serif; font-size: 52px; display: flex; align-items: center; justify-content: center; }
+    .of-t { font-weight: 700; font-size: 38px; line-height: 1.18; }
+    #of-s1 { top: 790px; } #of-s2 { top: 925px; } #of-s3 { top: 1060px; }
+  </style>
+  <div id="root" data-composition-id="oferta" data-width="1080" data-height="1920">
+    <div id="of-q">¿Tienes una tienda, una marca o un negocio local?</div>
+    <div id="of-big">Te hago el tuyo.</div>
+    <div id="of-s1" class="of-step"><div class="of-n">1</div><div class="of-t">Me mandas fotos de tu producto y tu local</div></div>
+    <div id="of-s2" class="of-step"><div class="of-n">2</div><div class="of-t">Lo convierto en un video con IA</div></div>
+    <div id="of-s3" class="of-step"><div class="of-n">3</div><div class="of-t">Te lo entrego listo para TikTok, Reels y Shorts</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#of-q", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.fromTo("#of-big", { opacity: 0, scale: 0.7, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 1.1);
+    [["#of-s1",2.4],["#of-s2",3.4],["#of-s3",4.4]].forEach(([s,t]) => {
+      tl.fromTo(s, { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, t);
+    });
+    tl.fromTo("#of-big", { y: 0 }, { y: -8, duration: 5.5, ease: "none", immediateRender: false }, 1.45);
+    window.__timelines["oferta"] = tl;
+  </script>
+</template>

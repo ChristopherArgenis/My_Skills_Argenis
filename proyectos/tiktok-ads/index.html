@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #140708; }
+      #root { position: relative; width: 100%; height: 100%; }
+      .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="28" data-width="1080" data-height="1920">
+      <!-- Footage -->
+      <video id="v-hook" class="clip full" src="assets/ad.mp4" muted playsinline
+        data-start="0" data-duration="3" data-media-start="3" data-track-index="0" style="z-index:1"></video>
+      <video id="v-ad" class="clip full" src="assets/ad.mp4" playsinline data-has-audio="true" data-volume="1"
+        data-start="6" data-duration="10" data-media-start="0" data-track-index="0" style="z-index:2"></video>
+
+      <!-- Escenas -->
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-track-kind="graphics"
+        data-start="0" data-duration="3" data-track-index="1" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="fotos" data-composition-id="fotos" data-composition-src="compositions/fotos.html" data-track-kind="graphics"
+        data-start="3" data-duration="3" data-track-index="1" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="anuncio" data-composition-id="anuncio" data-composition-src="compositions/anuncio.html" data-track-kind="graphics"
+        data-start="6" data-duration="10" data-track-index="1" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="oferta" data-composition-id="oferta" data-composition-src="compositions/oferta.html" data-track-kind="graphics"
+        data-start="16" data-duration="7" data-track-index="1" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="cta" data-composition-id="cta" data-composition-src="compositions/cta.html" data-track-kind="graphics"
+        data-start="23" data-duration="5" data-track-index="1" data-width="1080" data-height="1920" style="z-index:5"></div>
+
+      <!-- Música (original, sintetizada) y efectos -->
+      <audio id="mus-a" class="clip" src="assets/musica.wav" data-start="0" data-duration="6" data-media-start="0"
+        data-volume="0.55" data-fade-out="0.4" data-track-index="3"></audio>
+      <audio id="mus-b" class="clip" src="assets/musica.wav" data-start="16" data-duration="12" data-media-start="16"
+        data-volume="0.55" data-fade-in="0.3" data-track-index="3"></audio>
+      <audio id="sfx-1" class="clip" src="assets/sfx/whoosh.wav" data-start="2.85" data-duration="0.45" data-volume="0.7" data-track-index="4"></audio>
+      <audio id="sfx-2" class="clip" src="assets/sfx/whoosh.wav" data-start="5.85" data-duration="0.45" data-volume="0.7" data-track-index="4"></audio>
+      <audio id="sfx-3" class="clip" src="assets/sfx/whoosh.wav" data-start="15.85" data-duration="0.45" data-volume="0.7" data-track-index="4"></audio>
+      <audio id="sfx-4" class="clip" src="assets/sfx/whoosh.wav" data-start="22.85" data-duration="0.45" data-volume="0.7" data-track-index="4"></audio>
+      <audio id="pop-1" class="clip" src="assets/sfx/pop.wav" data-start="3.5" data-duration="0.12" data-volume="0.6" data-track-index="4"></audio>
+      <audio id="pop-2" class="clip" src="assets/sfx/pop.wav" data-start="3.8" data-duration="0.12" data-volume="0.6" data-track-index="4"></audio>
+      <audio id="pop-3" class="clip" src="assets/sfx/pop.wav" data-start="18.4" data-duration="0.12" data-volume="0.6" data-track-index="4"></audio>
+      <audio id="pop-4" class="clip" src="assets/sfx/pop.wav" data-start="19.4" data-duration="0.12" data-volume="0.6" data-track-index="4"></audio>
+      <audio id="pop-5" class="clip" src="assets/sfx/pop.wav" data-start="20.4" data-duration="0.12" data-volume="0.6" data-track-index="4"></audio>
+      <audio id="pop-6" class="clip" src="assets/sfx/pop.wav" data-start="23.55" data-duration="0.12" data-volume="0.6" data-track-index="4"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#v-hook", { scale: 1.12 }, { scale: 1.0, duration: 3, ease: "none" }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
