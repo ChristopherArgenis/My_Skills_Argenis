@@ -50,3 +50,15 @@ música en tendencia baja de volumen debajo de la voz. Se puede armar con HyperF
 - 3 videos fijados: este ejemplo, un antes/después (fotos → video) y uno de otro giro (comida, belleza).
 - Ten lista tu respuesta y tu precio para el primer DM, y una oferta de entrada (p. ej. primer video
   de prueba gratis o a precio bajo a cambio de testimonio y permiso para usarlo en tu portafolio).
+
+## Varios videos y 150 MXN: concentrar, no dividir
+1. **Publica todos sin pagar** y espera 48-72 h. El alcance orgánico es tu prueba A/B gratis.
+2. **Elige un ganador** por retención (tiempo promedio de visualización y % que lo ve completo), comentarios
+   "ANUNCIO", visitas al perfil y compartidos. Las vistas solas no cuentan.
+3. **Pon los 150 MXN en ese video** (o 100 + 50 solo si un segundo video está muy cerca y es de otro giro).
+   Nunca 50/50/50: con montos tan chicos cada promoción junta muy pocos datos, TikTok casi no alcanza a optimizar
+   y no vas a poder saber cuál funcionó.
+4. **Objetivo: Visitas al perfil.** El video promocionado lleva gente a tu perfil, y ahí los otros videos trabajan
+   gratis como portafolio. Así los demás también se aprovechan sin gastar en ellos.
+5. **Duración: 3 días**, no 1, para que la promoción tenga tiempo de encontrar a la gente correcta.
+6. Mide cuánto te costó cada visita al perfil y cada mensaje. Los siguientes 150 MXN van al siguiente ganador.
