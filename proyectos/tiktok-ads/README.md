@@ -1,20 +1,26 @@
-# TikTok: anuncios con IA para marcas (HyperFrames)
+# TikTok: anuncios con IA para marcas (HyperFrames) — v2.0
 
-Video vertical 1080×1920, 28 s, para presentar el servicio de anuncios con IA usando el ejemplo de Forever.
+Video vertical 1080×1920, 31.2 s, en **close loop**: la voz termina con "Y cuando te pregunten…" y el video
+vuelve a empezar con "¿Y cuánto te cobró el fotógrafo?". El último cuadro es idéntico al primero.
 
 | Tiempo | Escena | Archivo |
 |---|---|---|
-| 0–3 s | Gancho: "Este anuncio no tiene fotógrafo, ni modelo, ni estudio." | `compositions/hook.html` |
-| 3–6 s | "Hecho con IA a partir de 2 fotos reales: el outfit + el local" | `compositions/fotos.html` |
-| 6–16 s | El anuncio completo con su audio, subtítulos y la etiqueta "Ejemplo no oficial · hecho con IA" | `compositions/anuncio.html` |
-| 16–23 s | Oferta: "¿Tienes una tienda...? Te hago el tuyo." + 3 pasos | `compositions/oferta.html` |
-| 23–28 s | Llamado: "Comenta ANUNCIO" | `compositions/cta.html` |
+| 0–4.5 s | Chat con "la de la tienda de al lado": "¿Y cuánto te cobró el fotógrafo?" / "¿Cuál fotógrafo? 😏" | `compositions/chat.html` |
+| 4.5–8.6 s | "Esto lo hice con 2 fotos": polaroids del outfit y del local, "Mira 👇" | `compositions/fotos.html` |
+| 8.6–18.6 s | El anuncio con su audio, sin subtítulos; etiqueta "✨ Hecho con IA · ejemplo no oficial" arriba | `index.html` |
+| 18.6–26.7 s | "Si tienes una tienda / marca / negocio… Te hago el tuyo." + 3 pasos | `compositions/oferta.html` |
+| 26.7–31.2 s | Caja de comentario escribiendo "ANUNCIO", confeti, "y te hago uno de prueba", regreso al chat | `compositions/cta.html` |
 
-## Archivos que no se suben a git (`*.mp4`, `*.wav`)
-- `assets/ad.mp4`: el anuncio original de Gemini.
-- `assets/musica.wav` y `assets/sfx/*.wav`: se regeneran con
-  `python3 ../../herramientas/musica_tiktok.py 28 assets/musica.wav assets/sfx`.
+Transiciones: barrido vino (4.5 s), zoom + destello (8.6 s), barrido diagonal (18.6 s), iris (26.7 s), deslizamiento al chat (30.7 s).
+Tipografías: Bricolage Grotesque 800/600 y Permanent Marker (Google Fonts, OFL) en `assets/fonts/`.
+
+## Audio
+- Voz: ElevenLabs, voz "Valentina - Energetic and Radiant" (`j7e3J6ksqsziQcIGyAWI`), modelo `eleven_v4`,
+  archivo `assets/voz_take1.mp3` (una sola toma, cortada en 3 partes con `data-media-start`).
+- Música y efectos originales: `python3 ../../herramientas/musica_tiktok.py 40 assets/musica_loop.wav assets/sfx --loop`.
+  La música del final termina justo donde empieza la del inicio, para que el loop no se note.
+- No se suben a git (`*.mp4`, `*.wav`): `assets/ad.mp4` (el anuncio de Gemini), la música y los efectos.
 
 ## Comandos
 - Revisar: `node ../../.claude/skills/hyperframes/scripts/plugin-cli.mjs check --safe-zone tiktok`
-- Render: `node ../../.claude/skills/hyperframes/scripts/plugin-cli.mjs render -q delivery -o renders/tiktok_ads_ia.mp4`
+- Render: `node ../../.claude/skills/hyperframes/scripts/plugin-cli.mjs render -q delivery -o renders/tiktok_ads_ia_v2.mp4`

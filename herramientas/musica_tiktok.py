@@ -1,5 +1,6 @@
 # Beat original sintetizado (pop/house suave, 118 bpm) y efectos (whoosh, pop) para videos cortos.
-# Uso: python3 musica_tiktok.py <segundos> <salida_musica.wav> <carpeta_sfx>
+# Uso: python3 musica_tiktok.py <segundos> <salida_musica.wav> <carpeta_sfx> [--loop]
+# --loop: sin fade de entrada ni de salida, para videos en loop (close loop).
 import numpy as np, soundfile as sf, sys, os
 sr=48000; dur=float(sys.argv[1]); out=sys.argv[2]; sfx=sys.argv[3]
 rng=np.random.default_rng(7); t=np.arange(int(sr*dur))/sr; y=np.zeros((len(t),2))
@@ -38,7 +39,8 @@ for k in range(nb):
         add(s+q*b+b/2,chord([m+12 for m in ch],b*0.45),pan=-0.2,g=0.5)
         add(s+q*b,bass(r,b*0.9),g=0.5)
         add(s+q*b+b*0.75,bass(r+12,b*0.25),g=0.25)
-fade=np.clip(t/0.4,0,1)*np.clip((dur-t)/1.5,0,1); y*=fade[:,None]
+if '--loop' not in sys.argv:
+    fade=np.clip(t/0.4,0,1)*np.clip((dur-t)/1.5,0,1); y*=fade[:,None]
 y=y/np.max(np.abs(y))*0.7
 sf.write(out,y.astype(np.float32),sr)
 os.makedirs(sfx,exist_ok=True)
@@ -50,3 +52,14 @@ sp=rfft(w); fr=np.fft.rfftfreq(len(w),1/sr); w=irfft(sp*np.exp(-((fr-1800)/1500)
 sf.write(f"{sfx}/whoosh.wav",(w/np.max(np.abs(w))*0.6).astype(np.float32),sr)
 tt=np.arange(int(0.12*sr))/sr; p=np.sin(2*np.pi*(900-3000*tt)*tt)*np.exp(-tt*40)
 sf.write(f"{sfx}/pop.wav",(p*0.6).astype(np.float32),sr)
+
+# ding (notificación) y tecleo
+tt=np.arange(int(0.6*sr))/sr
+d=(np.sin(2*np.pi*1318.5*tt)+0.5*np.sin(2*np.pi*1975.5*tt))*np.exp(-tt*7)
+d[int(0.09*sr):]+=0.8*(np.sin(2*np.pi*1760*tt)*np.exp(-tt*7))[:len(d)-int(0.09*sr)]
+sf.write(f"{sfx}/ding.wav",(d/np.max(np.abs(d))*0.5).astype(np.float32),sr)
+ty=np.zeros(int(0.7*sr))
+for k in range(7):
+    i=int(k*0.09*sr+rng.integers(0,400)); n=int(0.025*sr)
+    ty[i:i+n]+=rng.standard_normal(n)*np.exp(-np.arange(n)/sr*250)*0.5
+sf.write(f"{sfx}/tecleo.wav",ty.astype(np.float32),sr)
