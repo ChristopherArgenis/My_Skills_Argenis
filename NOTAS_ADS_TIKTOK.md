@@ -62,3 +62,7 @@ música en tendencia baja de volumen debajo de la voz. Se puede armar con HyperF
    gratis como portafolio. Así los demás también se aprovechan sin gastar en ellos.
 5. **Duración: 3 días**, no 1, para que la promoción tenga tiempo de encontrar a la gente correcta.
 6. Mide cuánto te costó cada visita al perfil y cada mensaje. Los siguientes 150 MXN van al siguiente ganador.
+
+## Plan de negocio
+Documento completo (paquetes, precios de arranque, promoción, proceso, riesgos y 90 días):
+https://claude.ai/artifact/9AJGWUYp9udTQksCBPVBra
