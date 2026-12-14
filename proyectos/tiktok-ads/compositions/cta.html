@@ -4,28 +4,28 @@
     @font-face { font-family: "Bricolage"; src: url("assets/fonts/bricolage-600.woff2") format("woff2"); font-weight: 600; }
     @font-face { font-family: "Marker"; src: url("assets/fonts/marker.woff2") format("woff2"); font-weight: 400; }
     #root { position: absolute; inset: 0; font-family: "Bricolage", sans-serif; overflow: hidden; }
-    #ct-iris { position: absolute; inset: 0; background: #7a1f2b; }
-    #ct-bg { position: absolute; inset: -200px; background: radial-gradient(circle at 50% 45%, #a63446 0%, #7a1f2b 45%, #3d0d14 100%); }
-    #ct-1 { position: absolute; left: 130px; top: 340px; width: 760px; font-weight: 800; font-size: 86px; color: #f6efe7; }
+    #ct-iris { position: absolute; inset: 0; background: #a83a63; }
+    #ct-bg { position: absolute; inset: -200px; background: radial-gradient(circle at 50% 45%, #d46a92 0%, #a83a63 45%, #5e1f3b 100%); }
+    #ct-1 { position: absolute; left: 130px; top: 340px; width: 760px; font-weight: 800; font-size: 86px; color: #fbeef1; }
     #ct-box { position: absolute; left: 130px; top: 480px; width: 760px; height: 150px; background: #fff; border-radius: 75px; display: flex; align-items: center; padding: 0 30px 0 44px; box-shadow: 0 20px 44px rgba(0,0,0,.35); }
-    #ct-txt { flex: 1; font-weight: 800; font-size: 92px; color: #7a1f2b; letter-spacing: .02em; white-space: nowrap; }
+    #ct-txt { flex: 1; font-weight: 800; font-size: 92px; color: #a83a63; letter-spacing: .02em; white-space: nowrap; }
     #ct-txt span { display: none; }
-    #ct-cur { display: inline-block; width: 7px; height: 84px; background: #7a1f2b; vertical-align: middle; margin-left: 6px; }
-    #ct-send { flex: 0 0 100px; height: 100px; border-radius: 50%; background: #e0566f; display: flex; align-items: center; justify-content: center; }
+    #ct-cur { display: inline-block; width: 7px; height: 84px; background: #a83a63; vertical-align: middle; margin-left: 6px; }
+    #ct-send { flex: 0 0 100px; height: 100px; border-radius: 50%; background: #c43a6c; display: flex; align-items: center; justify-content: center; }
     #ct-send svg { width: 50px; height: 50px; }
-    #ct-2 { position: absolute; left: 130px; top: 700px; width: 760px; font-weight: 800; font-size: 64px; line-height: 1.08; color: #f6efe7; }
-    #ct-2 b { color: #ffc9d3; }
+    #ct-2 { position: absolute; left: 130px; top: 700px; width: 760px; font-weight: 800; font-size: 64px; line-height: 1.08; color: #fbeef1; }
+    #ct-2 b { color: #f9cfdc; }
     #ct-3 { position: absolute; left: 130px; top: 960px; width: 640px; font-family: "Marker", cursive; font-size: 88px; line-height: 1.05; color: #fff; }
     .ct-conf { position: absolute; width: 22px; height: 34px; border-radius: 4px; opacity: 0; }
     /* réplica del primer cuadro del chat, para el loop */
-    #ct-chat { position: absolute; inset: 0; background: #f6efe7; }
-    #ct-cdots { position: absolute; inset: 0; background-image: radial-gradient(#e6d6c8 3px, transparent 3px); background-size: 46px 46px; }
-    #ct-head { position: absolute; left: 130px; top: 270px; width: 760px; height: 130px; background: #fff; border-radius: 34px; box-shadow: 0 10px 30px rgba(60,20,25,.12); display: flex; align-items: center; gap: 24px; padding: 0 28px; }
-    #ct-av { flex: 0 0 84px; height: 84px; border-radius: 50%; background: #ffd9e0; display: flex; align-items: center; justify-content: center; }
+    #ct-chat { position: absolute; inset: 0; background: #fbeef1; }
+    #ct-cdots { position: absolute; inset: 0; background-image: radial-gradient(#f0d5dd 3px, transparent 3px); background-size: 46px 46px; }
+    #ct-head { position: absolute; left: 130px; top: 270px; width: 760px; height: 130px; background: #fff; border-radius: 34px; box-shadow: 0 10px 30px rgba(58,26,38,.12); display: flex; align-items: center; gap: 24px; padding: 0 28px; }
+    #ct-av { flex: 0 0 84px; height: 84px; border-radius: 50%; background: #f9cfdc; display: flex; align-items: center; justify-content: center; }
     #ct-av svg { width: 52px; height: 52px; }
-    .ct-name { font-weight: 800; font-size: 38px; color: #2a0d12; line-height: 1.05; }
+    .ct-name { font-weight: 800; font-size: 38px; color: #3a1a26; line-height: 1.05; }
     .ct-sub { font-weight: 600; font-size: 28px; color: #3f9b5a; }
-    #ct-typing { position: absolute; left: 130px; top: 470px; width: 150px; height: 92px; background: #fff; border-radius: 40px; border-bottom-left-radius: 10px; box-shadow: 0 10px 26px rgba(60,20,25,.14); display: flex; align-items: center; justify-content: center; gap: 12px; }
+    #ct-typing { position: absolute; left: 130px; top: 470px; width: 150px; height: 92px; background: #fff; border-radius: 40px; border-bottom-left-radius: 10px; box-shadow: 0 10px 26px rgba(58,26,38,.14); display: flex; align-items: center; justify-content: center; gap: 12px; }
     .ct-dot { width: 18px; height: 18px; border-radius: 50%; background: #b9a39a; }
   </style>
   <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
@@ -41,8 +41,8 @@
     <div id="ct-chat">
       <div id="ct-cdots"></div>
       <div id="ct-head">
-        <div id="ct-av"><svg viewBox="0 0 100 100" fill="none" stroke="#7a1f2b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40h72l-6-18H20z"/><path d="M20 40v38h60V40"/><path d="M42 78V56h16v22"/></svg></div>
-        <div><div class="ct-name">La de la tienda de al lado 👀</div><div class="ct-sub">escribiendo…</div></div>
+        <div id="ct-av"><svg viewBox="0 0 100 100" fill="none" stroke="#a83a63" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40h72l-6-18H20z"/><path d="M20 40v38h60V40"/><path d="M42 78V56h16v22"/></svg></div>
+        <div><div class="ct-name">Mi prima 👗</div><div class="ct-sub">escribiendo…</div></div>
       </div>
       <div id="ct-typing"><span class="ct-dot"></span><span class="ct-dot"></span><span class="ct-dot"></span></div>
     </div>
@@ -51,7 +51,7 @@
     // confeti con posiciones fijas (semilla) para que cada render sea igual
     const conf = document.getElementById("ct-confetti");
     let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-    const cols = ["#ffc9d3", "#ffe9b8", "#d7ecd9", "#ffffff", "#e0566f"];
+    const cols = ["#f9cfdc", "#ffe9b8", "#d7ecd9", "#ffffff", "#c43a6c"];
     const pieces = [];
     for (let i = 0; i < 28; i++) {
       const d = document.createElement("div"); d.className = "ct-conf"; d.id = "ct-cf" + i;

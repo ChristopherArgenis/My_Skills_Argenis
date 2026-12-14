@@ -24,3 +24,12 @@ Tipografías: Bricolage Grotesque 800/600 y Permanent Marker (Google Fonts, OFL)
 ## Comandos
 - Revisar: `node ../../.claude/skills/hyperframes/scripts/plugin-cli.mjs check --safe-zone tiktok`
 - Render: `node ../../.claude/skills/hyperframes/scripts/plugin-cli.mjs render -q delivery -o renders/tiktok_ads_ia_v2.mp4`
+
+## v3 de la serie (Forever (#1))
+Armado con `python3 herramientas/armar_serie.py <carpeta> <carpeta>/serie.json` a partir de la plantilla v2:
+- Gancho del chat según el giro del negocio (`chat_1`, `chat_2` en `serie.json`).
+- Escena "Con buen contenido visual: fotos, videos y más" en lugar de "2 fotos".
+- Paleta tomada del local y su logo (`paleta` en `serie.json`).
+- Voz de apertura nueva: `assets/voz_gancho.mp3` (Valentina, eleven_v4). Oferta y cierre: `assets/voz_take1.mp3`.
+- Frase de cierre sobre el anuncio: "No hay arrepentimiento cuando el dinero cae suelto."
+- 34.2 s, close loop.
