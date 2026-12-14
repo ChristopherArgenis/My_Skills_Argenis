@@ -1,0 +1,53 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage"; src: url("assets/fonts/bricolage-800.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Bricolage"; src: url("assets/fonts/bricolage-600.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: "Marker"; src: url("assets/fonts/marker.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; background: #faf3e8; font-family: "Bricolage", sans-serif; color: #2e1410; overflow: hidden; }
+    #of-grid { position: absolute; inset: 0; background-image: radial-gradient(#ecdcc8 3px, transparent 3px); background-size: 46px 46px; }
+    #of-trio { position: absolute; left: 130px; top: 300px; width: 760px; }
+    #of-si { font-weight: 800; font-size: 76px; line-height: 1.05; margin-bottom: 30px; }
+    .of-chip { position: absolute; width: 236px; height: 290px; border-radius: 34px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; box-shadow: 0 14px 30px rgba(46,20,16,.15); }
+    .of-chip svg { width: 110px; height: 110px; }
+    .of-chip span { font-weight: 800; font-size: 40px; }
+    #of-k1 { left: 0; top: 160px; background: #f6dcc6; transform: rotate(-4deg); }
+    #of-k2 { left: 262px; top: 190px; background: #ffe9b8; transform: rotate(3deg); }
+    #of-k3 { left: 524px; top: 160px; background: #d7ecd9; transform: rotate(-2deg); }
+    #of-big { position: absolute; left: 130px; top: 300px; width: 760px; font-weight: 800; font-size: 124px; line-height: .95; color: #8c1d3a; }
+    #of-under { position: absolute; left: 125px; top: 540px; width: 600px; height: 50px; }
+    .of-step { position: absolute; left: 130px; width: 650px; height: 124px; background: #fff; border-radius: 30px; display: flex; align-items: center; gap: 24px; padding: 0 26px; box-shadow: 0 10px 24px rgba(46,20,16,.12); }
+    .of-ic { flex: 0 0 72px; height: 72px; border-radius: 22px; background: #8c1d3a; font-size: 40px; display: flex; align-items: center; justify-content: center; }
+    .of-t { font-weight: 800; font-size: 50px; }
+    #of-s1 { top: 660px; } #of-s2 { top: 830px; } #of-s3 { top: 1000px; }
+    #of-spark { position: absolute; left: 700px; top: 770px; width: 90px; height: 90px; }
+  </style>
+  <div id="root" data-composition-id="oferta" data-width="1080" data-height="1920">
+    <div id="of-grid"></div>
+    <div id="of-trio">
+      <div id="of-si">Si tienes una…</div>
+      <div id="of-k1" class="of-chip"><svg viewBox="0 0 100 100" fill="none" stroke="#8c1d3a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40h72l-6-18H20z"/><path d="M20 40v38h60V40"/><path d="M42 78V56h16v22"/></svg><span>tienda</span></div>
+      <div id="of-k2" class="of-chip"><svg viewBox="0 0 100 100" fill="none" stroke="#8a5a00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 14 84 48 48 84 14 50V14z"/><circle cx="32" cy="32" r="6"/></svg><span>marca</span></div>
+      <div id="of-k3" class="of-chip"><svg viewBox="0 0 100 100" fill="none" stroke="#2f6b3c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="34" width="72" height="48" rx="8"/><path d="M36 34v-8a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v8"/><path d="M14 54h72"/></svg><span>negocio</span></div>
+    </div>
+    <div id="of-big">Te hago<br>el tuyo.</div>
+    <svg id="of-under" viewBox="0 0 600 50" fill="none" stroke="#a8324f" stroke-width="12" stroke-linecap="round"><path id="of-upath" d="M8 34C120 14 300 8 590 26"/></svg>
+    <div id="of-s1" class="of-step"><div class="of-ic">📸</div><div class="of-t">Me mandas fotos</div></div>
+    <div id="of-s2" class="of-step"><div class="of-ic">✨</div><div class="of-t">Lo hago video</div></div>
+    <div id="of-s3" class="of-step"><div class="of-ic">🚀</div><div class="of-t">Tú lo subes</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#of-si", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.25);
+    [["#of-k1",0.74],["#of-k2",1.62],["#of-k3",2.42]].forEach(([s,t]) => {
+      tl.fromTo(s, { opacity: 0, scale: 0.3, y: 120 }, { opacity: 1, scale: 1, y: 0, duration: 0.35, ease: "back.out(2.2)" }, t);
+    });
+    tl.fromTo("#of-trio", { y: 0, opacity: 1 }, { y: -400, opacity: 0, duration: 0.3, ease: "power3.in" }, 3.0);
+    tl.fromTo("#of-big", { opacity: 0, scale: 0.6, transformOrigin: "0% 0%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 3.25);
+    tl.fromTo("#of-upath", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDasharray: 600, strokeDashoffset: 0, duration: 0.4, ease: "power2.out" }, 3.6);
+    [["#of-s1",4.3],["#of-s2",5.62],["#of-s3",6.94]].forEach(([s,t]) => {
+      tl.fromTo(s, { opacity: 0, x: -160 }, { opacity: 1, x: 0, duration: 0.3, ease: "back.out(1.7)" }, t);
+    });
+    tl.fromTo("#of-big", { rotation: 0 }, { rotation: -2, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 4.3);
+    window.__timelines["oferta"] = tl;
+  </script>
+</template>

@@ -1,0 +1,51 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage"; src: url("assets/fonts/bricolage-800.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Bricolage"; src: url("assets/fonts/bricolage-600.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: "Marker"; src: url("assets/fonts/marker.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; background: #8c1d3a; font-family: "Bricolage", sans-serif; color: #faf3e8; overflow: hidden; }
+    #ft-bg { position: absolute; inset: -200px; background: radial-gradient(circle at 50% 45%, #b0465f 0%, #8c1d3a 45%, #2e1410 100%); }
+    #ft-wrap { position: absolute; inset: 0; }
+    #ft-l1 { position: absolute; left: 130px; top: 300px; width: 760px; font-weight: 800; font-size: 84px; line-height: 1; }
+    #ft-l2 { position: absolute; left: 130px; top: 400px; width: 800px; font-weight: 800; font-size: 120px; line-height: 1; color: #f6dcc6; }
+    #ft-circle { position: absolute; left: 104px; top: 418px; width: 150px; height: 175px; }
+    .ft-pol { position: absolute; top: 690px; width: 300px; height: 370px; background: #fff; border-radius: 10px; padding: 18px 18px 0; box-shadow: 0 22px 44px rgba(0,0,0,.4); }
+    .ft-ph { width: 264px; height: 255px; border-radius: 6px; display: flex; align-items: center; justify-content: center; }
+    .ft-ph svg { width: 150px; height: 150px; }
+    .ft-cap { font-family: "Marker", cursive; font-size: 46px; color: #2e1410; text-align: center; margin-top: 14px; }
+    .ft-tape { position: absolute; left: 105px; top: -18px; width: 90px; height: 34px; background: rgba(255,214,120,.8); transform: rotate(-4deg); }
+    #ft-p1 { left: 130px; } #ft-p1 .ft-ph { background: #f6dcc6; }
+    #ft-p2 { left: 470px; top: 705px; } #ft-p2 .ft-ph { background: #e6efe3; }
+    #ft-mira { display: none; position: absolute; left: 130px; top: 1160px; width: 640px; font-family: "Marker", cursive; font-size: 80px; color: #fff; }
+    #ft-l3 { position: absolute; left: 130px; top: 1078px; width: 640px; font-family: "Marker", cursive; font-size: 64px; color: #f6dcc6; }
+    #ft-flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="fotos" data-width="1080" data-height="1920">
+    <div id="ft-bg"></div>
+    <div id="ft-wrap">
+      <div id="ft-l1">Con buen</div>
+      <div id="ft-l2">contenido<br>visual</div>
+      
+      <div id="ft-p1" class="ft-pol"><div class="ft-tape"></div><div class="ft-ph"><svg viewBox="0 0 100 100" fill="none" stroke="#8c1d3a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="30" width="76" height="52" rx="10"/><circle cx="50" cy="56" r="15"/><path d="M36 30l6-10h16l6 10"/></svg></div><div class="ft-cap">fotos</div></div>
+      <div id="ft-p2" class="ft-pol"><div class="ft-tape"></div><div class="ft-ph"><svg viewBox="0 0 100 100" fill="none" stroke="#2f6b3c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="22" width="76" height="56" rx="12"/><path d="M43 38v24l20-12z"/></svg></div><div class="ft-cap">videos</div></div>
+      <div id="ft-l3">y más…</div>
+      <div id="ft-mira">Mira 👇</div>
+    </div>
+    <div id="ft-flash"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ft-bg", { scale: 1 }, { scale: 1.1, duration: 5.3, ease: "none" }, 0);
+    tl.fromTo("#ft-wrap", { y: 420, opacity: 0 }, { y: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, 0);
+    tl.fromTo("#ft-l2", { opacity: 0, scale: 0.5, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.4)" }, 0.7);
+    tl.fromTo("#ft-p1", { opacity: 0, y: 260, rotation: -20 }, { opacity: 1, y: 0, rotation: -6, duration: 0.4, ease: "back.out(1.8)" }, 1.76);
+    tl.fromTo("#ft-p2", { opacity: 0, y: 260, rotation: 20 }, { opacity: 1, y: 0, rotation: 5, duration: 0.4, ease: "back.out(1.8)" }, 2.32);
+    tl.fromTo("#ft-l3", { opacity: 0, scale: 0.4, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)" }, 3.04);
+    tl.fromTo("#ft-p1", { rotation: -6 }, { rotation: -9, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 3.64);
+    tl.fromTo("#ft-p2", { rotation: 5 }, { rotation: 8, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 3.79);
+    tl.fromTo("#ft-mira", { opacity: 0, scale: 0.4, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2.5)" }, 5.12);
+    tl.fromTo("#ft-wrap", { scale: 1 }, { scale: 3.2, opacity: 0, duration: 0.26, ease: "power3.in", immediateRender: false }, 5.04);
+    tl.fromTo("#ft-flash", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 5.18);
+    window.__timelines["fotos"] = tl;
+  </script>
+</template>
