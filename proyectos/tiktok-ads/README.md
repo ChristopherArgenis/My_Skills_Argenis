@@ -33,3 +33,7 @@ Armado con `python3 herramientas/armar_serie.py <carpeta> <carpeta>/serie.json` 
 - Voz de apertura nueva: `assets/voz_gancho.mp3` (Valentina, eleven_v4). Oferta y cierre: `assets/voz_take1.mp3`.
 - Frase de cierre sobre el anuncio: "No hay arrepentimiento cuando el dinero cae suelto."
 - 34.2 s, close loop.
+
+## v4: nuevo orden
+Gancho (chat) -> anuncio -> explicación ("contenido visual") -> oferta -> Comenta ANUNCIO -> loop. Sin la frase encima del anuncio; el "¡Mira!" de la voz ya no se usa. 33.5 s.
+Ojo: `armar_serie.py` arma el orden anterior; este orden se aplicó encima a mano.

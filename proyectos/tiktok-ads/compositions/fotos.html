@@ -16,7 +16,7 @@
     .ft-tape { position: absolute; left: 105px; top: -18px; width: 90px; height: 34px; background: rgba(255,214,120,.8); transform: rotate(-4deg); }
     #ft-p1 { left: 130px; } #ft-p1 .ft-ph { background: #f9cfdc; }
     #ft-p2 { left: 470px; top: 705px; } #ft-p2 .ft-ph { background: #e6efe3; }
-    #ft-mira { position: absolute; left: 130px; top: 1160px; width: 640px; font-family: "Marker", cursive; font-size: 80px; color: #fff; }
+    #ft-mira { display: none; position: absolute; left: 130px; top: 1160px; width: 640px; font-family: "Marker", cursive; font-size: 80px; color: #fff; }
     #ft-l3 { position: absolute; left: 130px; top: 1078px; width: 640px; font-family: "Marker", cursive; font-size: 64px; color: #f9cfdc; }
     #ft-flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
   </style>
@@ -35,7 +35,7 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#ft-bg", { scale: 1 }, { scale: 1.1, duration: 6.0, ease: "none" }, 0);
+    tl.fromTo("#ft-bg", { scale: 1 }, { scale: 1.1, duration: 5.3, ease: "none" }, 0);
     tl.fromTo("#ft-wrap", { y: 420, opacity: 0 }, { y: 0, opacity: 1, duration: 0.32, ease: "power3.out" }, 0);
     tl.fromTo("#ft-l2", { opacity: 0, scale: 0.5, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.4)" }, 0.64);
     tl.fromTo("#ft-p1", { opacity: 0, y: 260, rotation: -20 }, { opacity: 1, y: 0, rotation: -6, duration: 0.4, ease: "back.out(1.8)" }, 1.84);
@@ -44,8 +44,8 @@
     tl.fromTo("#ft-p1", { rotation: -6 }, { rotation: -9, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 3.68);
     tl.fromTo("#ft-p2", { rotation: 5 }, { rotation: 8, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 3.83);
     tl.fromTo("#ft-mira", { opacity: 0, scale: 0.4, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2.5)" }, 5.2);
-    tl.fromTo("#ft-wrap", { scale: 1 }, { scale: 3.2, opacity: 0, duration: 0.26, ease: "power3.in", immediateRender: false }, 5.74);
-    tl.fromTo("#ft-flash", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 5.88);
+    tl.fromTo("#ft-wrap", { scale: 1 }, { scale: 3.2, opacity: 0, duration: 0.26, ease: "power3.in", immediateRender: false }, 5.04);
+    tl.fromTo("#ft-flash", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 5.18);
     window.__timelines["fotos"] = tl;
   </script>
 </template>
