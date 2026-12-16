@@ -1,0 +1,78 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage"; src: url("assets/fonts/bricolage-800.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Bricolage"; src: url("assets/fonts/bricolage-600.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: "Marker"; src: url("assets/fonts/marker.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; font-family: "Bricolage", sans-serif; overflow: hidden; }
+    #ct-iris { position: absolute; inset: 0; background: #5a7a56; }
+    #ct-bg { position: absolute; inset: -200px; background: radial-gradient(circle at 50% 45%, #6f8e66 0%, #5a7a56 45%, #22301f 100%); }
+    #ct-1 { position: absolute; left: 130px; top: 340px; width: 760px; font-weight: 800; font-size: 86px; color: #f7faf4; }
+    #ct-box { position: absolute; left: 130px; top: 480px; width: 760px; height: 150px; background: #fff; border-radius: 75px; display: flex; align-items: center; padding: 0 30px 0 44px; box-shadow: 0 20px 44px rgba(0,0,0,.35); }
+    #ct-txt { flex: 1; font-weight: 800; font-size: 92px; color: #5a7a56; letter-spacing: .02em; white-space: nowrap; }
+    #ct-txt span { display: none; }
+    #ct-cur { display: inline-block; width: 7px; height: 84px; background: #5a7a56; vertical-align: middle; margin-left: 6px; }
+    #ct-send { flex: 0 0 100px; height: 100px; border-radius: 50%; background: #c44d6b; display: flex; align-items: center; justify-content: center; }
+    #ct-send svg { width: 50px; height: 50px; }
+    #ct-2 { position: absolute; left: 130px; top: 700px; width: 760px; font-weight: 800; font-size: 64px; line-height: 1.08; color: #f7faf4; }
+    #ct-2 b { color: #f7d7de; }
+    #ct-3 { position: absolute; left: 130px; top: 960px; width: 640px; font-family: "Marker", cursive; font-size: 88px; line-height: 1.05; color: #fff; }
+    .ct-conf { position: absolute; width: 22px; height: 34px; border-radius: 4px; opacity: 0; }
+    /* réplica del primer cuadro del chat, para el loop */
+    #ct-chat { position: absolute; inset: 0; background: #f7faf4; }
+    #ct-cdots { position: absolute; inset: 0; background-image: radial-gradient(#dfe8d8 3px, transparent 3px); background-size: 46px 46px; }
+    #ct-head { position: absolute; left: 130px; top: 270px; width: 760px; height: 130px; background: #fff; border-radius: 34px; box-shadow: 0 10px 30px rgba(34, 48, 31,.12); display: flex; align-items: center; gap: 24px; padding: 0 28px; }
+    #ct-av { flex: 0 0 84px; height: 84px; border-radius: 50%; background: #f7d7de; display: flex; align-items: center; justify-content: center; }
+    #ct-av svg { width: 52px; height: 52px; }
+    .ct-name { font-weight: 800; font-size: 38px; color: #22301f; line-height: 1.05; }
+    .ct-sub { font-weight: 600; font-size: 28px; color: #3f9b5a; }
+    #ct-typing { position: absolute; left: 130px; top: 470px; width: 150px; height: 92px; background: #fff; border-radius: 40px; border-bottom-left-radius: 10px; box-shadow: 0 10px 26px rgba(34, 48, 31,.14); display: flex; align-items: center; justify-content: center; gap: 12px; }
+    .ct-dot { width: 18px; height: 18px; border-radius: 50%; background: #b9a39a; }
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div id="ct-iris">
+      <div id="ct-bg"></div>
+      <div id="ct-1">Comenta</div>
+      <div id="ct-box"><div id="ct-txt"><span>A</span><span>N</span><span>U</span><span>N</span><span>C</span><span>I</span><span>O</span><i id="ct-cur"></i></div>
+        <div id="ct-send"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 20 21 12 3 4v6l12 2-12 2z"/></svg></div></div>
+      <div id="ct-2">y te hago<br><b>uno de prueba</b> 🎁</div>
+      <div id="ct-3">Y cuando te pregunten…</div>
+      <div id="ct-confetti"></div>
+    </div>
+    <div id="ct-chat">
+      <div id="ct-cdots"></div>
+      <div id="ct-head">
+        <div id="ct-av"><svg viewBox="0 0 100 100" fill="none" stroke="#5a7a56" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40h72l-6-18H20z"/><path d="M20 40v38h60V40"/><path d="M42 78V56h16v22"/></svg></div>
+        <div><div class="ct-name">Mi mejor amiga 🌷</div><div class="ct-sub">escribiendo…</div></div>
+      </div>
+      <div id="ct-typing"><span class="ct-dot"></span><span class="ct-dot"></span><span class="ct-dot"></span></div>
+    </div>
+  </div>
+  <script>
+    // confeti con posiciones fijas (semilla) para que cada render sea igual
+    const conf = document.getElementById("ct-confetti");
+    let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const cols = ["#f7d7de", "#ffe9b8", "#d7ecd9", "#ffffff", "#c44d6b"];
+    const pieces = [];
+    for (let i = 0; i < 28; i++) {
+      const d = document.createElement("div"); d.className = "ct-conf"; d.id = "ct-cf" + i;
+      d.style.left = "500px"; d.style.top = "550px"; d.style.background = cols[i % 5];
+      conf.appendChild(d); pieces.push([d, (rnd() - 0.5) * 900, -200 - rnd() * 500, 300 + rnd() * 700, rnd() * 720]);
+    }
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ct-iris", { clipPath: "circle(0% at 50% 45%)" }, { clipPath: "circle(120% at 50% 45%)", duration: 0.45, ease: "power3.in" }, 0);
+    tl.fromTo("#ct-1", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.28, ease: "power3.out" }, 0.2);
+    tl.fromTo("#ct-box", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 0.35);
+    document.querySelectorAll("#ct-txt span").forEach((s, i) => tl.fromTo(s, { display: "none" }, { display: "inline", duration: 0.01 }, 0.68 + i * 0.08));
+    tl.fromTo("#ct-cur", { opacity: 1 }, { opacity: 0, duration: 0.01 }, 1.4);
+    tl.fromTo("#ct-send", { scale: 1 }, { scale: 0.8, duration: 0.08, yoyo: true, repeat: 1, ease: "power2.inOut" }, 1.3);
+    tl.fromTo("#ct-box", { y: 0 }, { y: -10, duration: 0.2, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.4);
+    pieces.forEach(([d, dx, up, down, rot]) => {
+      tl.fromTo(d, { x: 0, y: 0, rotation: 0, opacity: 0 }, { x: dx, y: up, rotation: rot, opacity: 1, duration: 0.5, ease: "power2.out" }, 1.4);
+      tl.to(d, { y: down, opacity: 0, duration: 0.9, ease: "power1.in" }, 1.9);
+    });
+    tl.fromTo("#ct-2", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.48);
+    tl.fromTo("#ct-3", { opacity: 0, rotation: -6, scale: 0.6, transformOrigin: "0% 50%" }, { opacity: 1, rotation: -3, scale: 1, duration: 0.3, ease: "back.out(2.4)" }, 2.75);
+    tl.fromTo("#ct-chat", { y: 1920 }, { y: 0, duration: 0.42, ease: "power3.out" }, 4.0);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>
