@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El último tren del verano</title>
+<meta name="claude:search" content="Un tráiler de anime en tiempo real hecho con three.js: una estación junto al mar al atardecer, cumulonimbos gigantes, una chica con sombrero de paja y un tren local, hasta una noche con estrellas fugaces. Se reproduce con música sintetizada y controles de pausa, sonido y avance. Escena cinematográfica estilo anime, cel shading, cortometraje.">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font: 13px/1.3 "M PLUS Rounded 1c", ui-sans-serif, system-ui, sans-serif; }
+  #stage { position: relative; background: #000; display: flex; align-items: center; justify-content: center; user-select: none; -webkit-user-select: none; touch-action: none; }
+  #frame { position: relative; background: #000; overflow: hidden; container-type: size; }
+  #view { display: block; }
+  #endcard { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; color: #f3eee6; text-align: center; visibility: hidden; }
+  #endcard .t { font-size: 4.2cqw; font-weight: 700; letter-spacing: .08em; line-height: 1.1; }
+  #endcard .jp { margin-top: 2.4cqh; font-size: 1.8cqw; letter-spacing: .5em; padding-left: .5em; color: #ffb3a1; }
+  #endcard .by { margin-top: 6cqh; font-size: 1.05cqw; letter-spacing: .3em; padding-left: .3em; color: #c9c0d6; }
+  #endcard .tech { margin-top: 2cqh; font-size: .82cqw; line-height: 1.9; letter-spacing: .18em; padding-left: .18em; color: #8e88a0; }
+  #endcard .t, #endcard .jp, #endcard .by, #endcard .tech { opacity: 0; }
+  #start { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2em; background: linear-gradient(180deg, rgba(20,30,80,.55), rgba(240,120,80,.35)); color: #fff; text-align: center; padding: 1em; }
+  #start[hidden] { display: none; }
+  #start h1 { margin: 0; font-size: clamp(26px, 4.6vw, 52px); line-height: 1.05; letter-spacing: .04em; text-shadow: 0 2px 18px rgba(30, 10, 60, .45); }
+  #start p { margin: 0; font-size: clamp(14px, 1.7vw, 18px); color: #ffe4d6; letter-spacing: .4em; padding-left: .4em; }
+  #start button { font: inherit; cursor: pointer; border: 0; color: #fff; }
+  #bStart { display: flex; align-items: center; gap: .8em; min-height: 44px; padding: .8em 1.8em .8em 1.4em; border-radius: 3em; font-size: 17px; background: #ff6f61; box-shadow: 0 6px 24px rgba(255, 111, 97, .45); }
+  #bStart:hover, #bStart:focus-visible { background: #ff8576; outline: 2px solid #fff; outline-offset: 3px; }
+  #bStart:disabled { opacity: .65; cursor: progress; }
+  .tri { width: 0; height: 0; border-left: .75em solid #fff; border-top: .48em solid transparent; border-bottom: .48em solid transparent; }
+  #bSilent { background: none; font-size: 14px; opacity: .8; min-height: 44px; padding: 0 1em; text-decoration: underline; }
+  #bSilent:hover, #bSilent:focus-visible { opacity: 1; outline: 2px solid #fff; }
+  #load { min-height: 1.3em; font-size: 14px; color: #ffe4d6; letter-spacing: .05em; }
+  #bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14%; min-height: 44px; display: flex; align-items: center; gap: 1em; padding: 0 1.4em; box-sizing: border-box; opacity: 0; transition: opacity .4s; }
+  #bar.on, #bar:focus-within { opacity: 1; }
+  #bar button { font: inherit; font-size: 13px; color: #d9d2e6; background: none; border: 0; min-height: 44px; padding: 0 .5em; cursor: pointer; white-space: nowrap; }
+  #bar button:hover, #bar button:focus-visible { color: #fff; outline: none; text-decoration: underline; }
+  #seek { flex: 1; align-self: stretch; display: flex; align-items: center; position: relative; cursor: pointer; touch-action: none; }
+  #track { flex: 1; height: 2px; background: #3d3650; position: relative; }
+  #prog { position: absolute; inset: 0; background: #ff8576; transform-origin: left center; transform: scaleX(0); }
+  #ticks i { position: absolute; top: -4px; bottom: -4px; width: 1px; background: #7d7398; }
+  @media (prefers-reduced-motion: reduce) { #bar { transition: none; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage">
+  <div id="frame">
+    <canvas id="view"></canvas>
+    <div id="endcard">
+      <div class="t">El último tren del verano</div>
+      <div class="jp">夏の終わりの列車</div>
+      <div class="by">Escena en tiempo real · three.js</div>
+      <div class="tech">Hecha con la skill «Three.js Cinematic» de Michael Heina (MIT)<br>Música y sonido sintetizados en el navegador</div>
+    </div>
+    <div id="start">
+      <h1>El último tren del verano</h1>
+      <p>夏の終わりの列車</p>
+      <button id="bStart" type="button"><span class="tri"></span>Ver con sonido</button>
+      <button id="bSilent" type="button">Ver sin sonido</button>
+      <div id="load">Cargando la escena…</div>
+    </div>
+  </div>
+  <div id="bar">
+    <button id="bPlay" type="button">Pausa</button>
+    <div id="seek"><div id="track"><div id="prog"></div><div id="ticks"></div></div></div>
+    <button id="bSound" type="button">Sonido: sí</button>
+    <button id="bFull" type="button">Pantalla completa</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
