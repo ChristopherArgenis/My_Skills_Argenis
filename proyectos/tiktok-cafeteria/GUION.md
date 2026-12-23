@@ -45,3 +45,16 @@ NO on-screen text except the "Café Marea" sign, NO subtitles, NO brand logos, N
 
 Etiqueta en pantalla: "Ejemplo de concepto". Lo de IA va en la descripción.
 Paleta: café espresso, crema, verde azulado (la puerta) y coral del atardecer.
+
+## Guion para tu voz (grábalo de corrido, con 2 segundos de silencio entre partes)
+Cada parte tiene unos 10 s en el video. Si no te alcanza, no te apures: yo ajusto.
+1. ¿Tienes una cafetería en Ensenada… y entre semana se ve así?
+2. Mientras tanto, la gente busca "café cerca de mí"… y tu café no aparece.
+3. Te ayudamos a posicionarte en Google Maps: fotos que antojan, horario, ubicación y reseñas.
+4. Y te registramos en DiDi Food, Uber Eats y Rappi, para que vendas aunque el cliente no salga de su casa.
+5. Más gente te encuentra, más pedidos te llegan… ¡y tu café se llena!
+6. ¿Tienes una cafetería en Ensenada? Comenta CAFÉ y te digo cómo empezar.
+
+## Estado
+- Clips 1–5 listos (el 4 y el 5 se cortaron de los archivos combinados). El clip 6 está pendiente y por ahora hay un fondo de atardecer provisional.
+- La voz de ElevenLabs no se generó porque se acabaron los créditos: la voz será la del usuario.
