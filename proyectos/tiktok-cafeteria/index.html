@@ -87,10 +87,10 @@
         background: radial-gradient(120% 80% at 50% 30%, #ff9a6b 0%, #c8553d 38%, #3b1f14 80%); }
       #s6-t { top: 380px; font-size: 84px; text-align: left; }
       #s6-t span { color: var(--oro); }
-      #s6-box { left: 130px; top: 820px; width: 690px; padding: 30px 36px; display: flex; align-items: center; gap: 20px; font-size: 44px; font-weight: 600; color: #888; }
+      #s6-box { left: 130px; top: 1070px; width: 690px; padding: 30px 36px; display: flex; align-items: center; gap: 20px; font-size: 44px; font-weight: 600; color: #888; }
       #s6-box b { color: var(--esp); font-size: 64px; font-weight: 800; }
       #s6-box .send { margin-left: auto; margin-right: 10px; width: 80px; height: 80px; border-radius: 50%; background: var(--coral); color: #fff; font-size: 44px; display: flex; align-items: center; justify-content: center; }
-      #s6-sub { top: 1010px; width: 620px; font-size: 38px; font-weight: 600; }
+      #s6-sub { top: 1220px; width: 620px; font-size: 38px; font-weight: 600; }
       #s6-cup { left: 760px; top: 1060px; width: 220px; height: 220px; }
 
       .wipe { position: absolute; left: -400px; top: 0; width: 1880px; height: 1920px; }
@@ -104,7 +104,7 @@
       <video id="c3" class="clip full" src="assets/clip3.mp4" muted playsinline data-start="20" data-duration="10" data-media-start="0" data-track-index="0"></video>
       <video id="c4" class="clip full" src="assets/clip4.mp4" muted playsinline data-start="30" data-duration="9.9" data-media-start="0" data-track-index="0"></video>
       <video id="c5" class="clip full" src="assets/clip5.mp4" muted playsinline data-start="39.9" data-duration="10.1" data-media-start="0" data-track-index="9"></video>
-      <div id="s6-bg" class="clip" data-start="50" data-duration="10" data-track-index="0"></div>
+      <video id="c6" class="clip full" src="assets/clip6.mp4" muted playsinline data-start="50" data-duration="10" data-media-start="0" data-track-index="0"></video>
       <div id="shade" class="clip shade" data-start="0" data-duration="60" data-track-index="10" style="z-index:2"></div>
 
       <div id="badge" class="clip" data-start="0.6" data-duration="49.4" data-track-index="11" style="z-index:8">✨ Ejemplo de concepto</div>
@@ -157,10 +157,9 @@
       <img id="s5-chart" class="clip ico" src="assets/iconos/icono_grafica.png" data-start="41.8" data-duration="8.0" data-track-index="3" style="z-index:6">
 
       <!-- S6: CTA -->
-      <div id="s6-t" class="clip titulo" data-start="50.2" data-duration="9.8" data-track-index="1" style="z-index:5">¿Tienes una cafetería en <span>Ensenada</span>?</div>
-      <div id="s6-box" class="clip card" data-start="51.0" data-duration="9.0" data-track-index="2" style="z-index:5">Comenta <b id="s6-word"></b><span class="send">➤</span></div>
-      <div id="s6-sub" class="clip titulo" data-start="52.6" data-duration="7.4" data-track-index="3" style="z-index:5">Google Maps · DiDi Food · Uber Eats · Rappi</div>
-      <img id="s6-cup" class="clip ico" src="assets/iconos/icono_cafe.png" data-start="51.6" data-duration="8.4" data-track-index="4" style="z-index:6">
+      <div id="s6-t" class="clip titulo" data-start="52.2" data-duration="7.8" data-track-index="1" style="z-index:5">¿Tienes una cafetería en <span>Ensenada</span>?</div>
+      <div id="s6-box" class="clip card" data-start="53.0" data-duration="7.0" data-track-index="2" style="z-index:5">Comenta <b id="s6-word"></b><span class="send">➤</span></div>
+      <div id="s6-sub" class="clip titulo" data-start="54.4" data-duration="5.6" data-track-index="3" style="z-index:5">Google Maps · DiDi Food · Uber Eats · Rappi</div>
 
       <!-- Transiciones -->
       <div id="w1" class="clip wipe" data-start="9.75" data-duration="0.5" data-track-index="12" style="z-index:9;background:var(--crema)"></div>
@@ -195,8 +194,8 @@
       <audio id="fx17" class="clip" src="assets/sfx/whoosh.wav" data-start="39.55" data-duration="0.45" data-volume="0.7" data-track-index="14"></audio>
       <audio id="fx18" class="clip" src="assets/sfx/ding.wav" data-start="44.4" data-duration="0.6" data-volume="0.6" data-track-index="14"></audio>
       <audio id="fx19" class="clip" src="assets/sfx/whoosh.wav" data-start="49.65" data-duration="0.45" data-volume="0.7" data-track-index="14"></audio>
-      <audio id="fx20" class="clip" src="assets/sfx/tecleo.wav" data-start="51.6" data-duration="0.7" data-volume="0.8" data-track-index="14"></audio>
-      <audio id="fx21" class="clip" src="assets/sfx/ding.wav" data-start="52.4" data-duration="0.6" data-volume="0.6" data-track-index="14"></audio>
+      <audio id="fx20" class="clip" src="assets/sfx/tecleo.wav" data-start="53.5" data-duration="0.7" data-volume="0.8" data-track-index="14"></audio>
+      <audio id="fx21" class="clip" src="assets/sfx/ding.wav" data-start="54.3" data-duration="0.6" data-volume="0.6" data-track-index="14"></audio>
     </div>
     <script>
       const tl = gsap.timeline({ paused: true });
@@ -263,14 +262,13 @@
       OUT(["#s5-t", "#s5-cnt", "#s5-chart"], 49.45);
 
       // S6
-      tl.fromTo("#s6-bg", { scale: 1.15 }, { scale: 1, duration: 3, ease: "power2.out" }, 50);
-      IN("#s6-t", 50.25);
-      IN("#s6-box", 51.0, { opacity: 0, y: 80 });
-      type("#s6-word", "CAFÉ ☕", 51.6, 8);
-      tl.fromTo("#s6-box .send", { scale: 1 }, { scale: 1.25, duration: .18, yoyo: true, repeat: 1 }, 52.4);
-      IN("#s6-cup", 51.6, { opacity: 0, rotation: -25, scale: .4 });
-      IN("#s6-sub", 52.6, { opacity: 0, y: 30 });
-      tl.to("#s6-box", { scale: 1.04, duration: .6, yoyo: true, repeat: 7, ease: "sine.inOut" }, 53.2);
+      tl.fromTo("#c6", { scale: 1.12 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 50);
+      IN("#s6-t", 52.25);
+      IN("#s6-box", 53.0, { opacity: 0, y: 80 });
+      type("#s6-word", "CAFÉ ☕", 53.5, 8);
+      tl.fromTo("#s6-box .send", { scale: 1 }, { scale: 1.25, duration: .18, yoyo: true, repeat: 1 }, 54.3);
+      IN("#s6-sub", 54.4, { opacity: 0, y: 30 });
+      tl.to("#s6-box", { scale: 1.04, duration: .6, yoyo: true, repeat: 4, ease: "sine.inOut" }, 55.0);
 
       // barridos
       ["#w1", "#w2", "#w3", "#w4", "#w5"].forEach((w, i) =>

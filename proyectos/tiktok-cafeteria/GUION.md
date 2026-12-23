@@ -56,5 +56,5 @@ Cada parte tiene unos 10 s en el video. Si no te alcanza, no te apures: yo ajust
 6. ¿Tienes una cafetería en Ensenada? Comenta CAFÉ y te digo cómo empezar.
 
 ## Estado
-- Clips 1–5 listos (el 4 y el 5 se cortaron de los archivos combinados). El clip 6 está pendiente y por ahora hay un fondo de atardecer provisional.
+- Clips 1–6 listos. El 4, el 5 y el 6 se cortaron de los archivos combinados; el 6 se alargó un 4.5 % para llenar sus 10 s.
 - La voz de ElevenLabs no se generó porque se acabaron los créditos: la voz será la del usuario.
